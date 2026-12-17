@@ -1,0 +1,7 @@
+Quantity,Front,Rear,Limit
+Current (mA),19.96,19.96,20
+Force (kN),21.395,26.774,120
+Spool (mm),0.395,0.394,0.485
+Load flow (L/min),56.157,56.482,132
+Suspension roll (deg),0.359,0.334,7
+Tyre slip (deg),2.226,2.058,3

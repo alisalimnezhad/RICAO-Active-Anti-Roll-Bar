@@ -1,0 +1,7 @@
+Quantity,Reference,Present model,Error_percent
+Passive R_F,0.293,0.296,1.30
+Passive R_R,0.341,0.372,8.99
+sampled LQR baseline R_F,0.094,0.091,3.20
+sampled LQR baseline R_R,0.013,0.012,3.06
+sampled LQR baseline u_F (mA),0.331,0.315,4.94
+sampled LQR baseline u_R (mA),1.6,1.584,0.99

@@ -1,0 +1,4 @@
+Current limit_mA,L_FIR_family,Proposed_U,Archived_FIR_gap,Family width_percent,Best discrete LQR_U
+5,0.14,0.14,,0.166,0.185
+10,0.102,0.102,,0.178,0.158
+20,0.046,0.046,3.58e-4,0.776,0.158

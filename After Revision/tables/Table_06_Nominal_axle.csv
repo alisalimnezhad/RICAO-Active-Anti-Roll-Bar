@@ -1,0 +1,5 @@
+Controller,U_F,U_R,I_F_mA,I_R_mA,Max_UF_UR,Front reduction_percent
+Sampled LQR baseline,0.152,0.021,5.274,4.151,0.152,0
+Equal-current balanced,0.139,0.029,5.274,4.151,0.139,8.74
+Equal-current rear-protected,0.141,0.021,5.274,4.151,0.141,7.44
+20 mA rear-protected,0.051,0.02,19.96,19.96,0.051,66.77

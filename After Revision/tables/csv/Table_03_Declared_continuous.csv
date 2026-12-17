@@ -1,0 +1,10 @@
+Output,Limit,Unit,Basis and status
+"Current, each channel",20,mA,"Declared command cap; not manufacturer-verified here"
+"Actuator force, each channel",120,kN,"Adopted model constraint; hardware rating not independently established"
+Spool displacement,0.485,mm,"Servo-valve stroke limit used by the model"
+Load flow,132,L/min,"Model valve-flow limit, equivalent to 2.2e-3 m^3/s"
+Suspension relative roll,7,deg,"Analysis guard, not a validated hardware limit"
+Tyre slip,3,deg,"Linear-tyre-domain guard"
+Body roll,5,deg,"Analysis guard, not a validated hardware limit"
+Sideslip,3,deg,"Linear-tyre-domain guard"
+"Axle LTR (interpretive)",1,dimensionless,"Incipient wheel-lift threshold from axle normal-load definition; not imposed as an optimization constraint"
