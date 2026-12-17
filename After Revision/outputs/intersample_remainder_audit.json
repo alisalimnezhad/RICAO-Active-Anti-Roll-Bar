@@ -1,0 +1,162 @@
+{
+  "augmented_state_order": [
+    "10 scaled plant states",
+    "2 normalized held currents",
+    "road-wheel angle",
+    "road-wheel steering rate"
+  ],
+  "formula": "M_y = |C_a J^2| exp(|J| h) vbar; chord remainder = M_y * phase_spacing^2 / 8, applied separately within each hold interval",
+  "hold_interval_s": 0.02,
+  "hold_intervals_per_4s_horizon": 200,
+  "independent_formula_reconstruction_max_abs_difference": 0.0,
+  "induced_infinity_norm_J_per_s": 147.8,
+  "induced_matrix_norm": "infinity norm, max_i sum_j |J_ij|",
+  "interval_start_componentwise_support_bound_vbar": [
+    0.2894539504721133,
+    0.19290094034527075,
+    0.0692108120525072,
+    0.015826794133496764,
+    0.01636477197840187,
+    0.0038725197007453394,
+    0.19076868333932925,
+    0.3857467073305524,
+    0.2737807996928316,
+    0.38265796370450533,
+    0.9780971202974744,
+    0.9775945707871703,
+    0.03490658503988659,
+    0.08726646259971647
+  ],
+  "limiting_plant": {
+    "mass_fraction": 0.05,
+    "payload_height": 1.475,
+    "set": "structured",
+    "speed_kmh": 75.0
+  },
+  "per_output": [
+    {
+      "81_phase_remainder": 1.842833678636786e-05,
+      "M_y_per_s2_normalized": 2358.827108655086,
+      "controller_interval_s": 0.02,
+      "output": "front_LTR",
+      "phase_spacing_s": 0.00025
+    },
+    {
+      "81_phase_remainder": 4.3355602610630335e-05,
+      "M_y_per_s2_normalized": 5549.517134160682,
+      "controller_interval_s": 0.02,
+      "output": "rear_LTR",
+      "phase_spacing_s": 0.00025
+    },
+    {
+      "81_phase_remainder": 0.0,
+      "M_y_per_s2_normalized": 0.0,
+      "controller_interval_s": 0.02,
+      "output": "front_current",
+      "phase_spacing_s": 0.00025
+    },
+    {
+      "81_phase_remainder": 0.0,
+      "M_y_per_s2_normalized": 0.0,
+      "controller_interval_s": 0.02,
+      "output": "rear_current",
+      "phase_spacing_s": 0.00025
+    },
+    {
+      "81_phase_remainder": 2.6096669943095576e-05,
+      "M_y_per_s2_normalized": 3340.373752716234,
+      "controller_interval_s": 0.02,
+      "output": "front_force",
+      "phase_spacing_s": 0.00025
+    },
+    {
+      "81_phase_remainder": 3.1843557551121306e-05,
+      "M_y_per_s2_normalized": 4075.9753665435264,
+      "controller_interval_s": 0.02,
+      "output": "rear_force",
+      "phase_spacing_s": 0.00025
+    },
+    {
+      "81_phase_remainder": 0.001015610919403631,
+      "M_y_per_s2_normalized": 129998.1976836648,
+      "controller_interval_s": 0.02,
+      "output": "front_spool",
+      "phase_spacing_s": 0.00025
+    },
+    {
+      "81_phase_remainder": 0.0010116486305623605,
+      "M_y_per_s2_normalized": 129491.02471198213,
+      "controller_interval_s": 0.02,
+      "output": "rear_spool",
+      "phase_spacing_s": 0.00025
+    },
+    {
+      "81_phase_remainder": 0.0005646006860964194,
+      "M_y_per_s2_normalized": 72268.88782034168,
+      "controller_interval_s": 0.02,
+      "output": "front_flow",
+      "phase_spacing_s": 0.00025
+    },
+    {
+      "81_phase_remainder": 0.0005634872983779399,
+      "M_y_per_s2_normalized": 72126.3741923763,
+      "controller_interval_s": 0.02,
+      "output": "rear_flow",
+      "phase_spacing_s": 0.00025
+    },
+    {
+      "81_phase_remainder": 5.169889695095535e-06,
+      "M_y_per_s2_normalized": 661.7458809722284,
+      "controller_interval_s": 0.02,
+      "output": "front_suspension_roll",
+      "phase_spacing_s": 0.00025
+    },
+    {
+      "81_phase_remainder": 8.991451463252483e-06,
+      "M_y_per_s2_normalized": 1150.9057872963178,
+      "controller_interval_s": 0.02,
+      "output": "rear_suspension_roll",
+      "phase_spacing_s": 0.00025
+    },
+    {
+      "81_phase_remainder": 8.036689324445976e-06,
+      "M_y_per_s2_normalized": 1028.6962335290848,
+      "controller_interval_s": 0.02,
+      "output": "sideslip",
+      "phase_spacing_s": 0.00025
+    },
+    {
+      "81_phase_remainder": 2.638792218966963e-06,
+      "M_y_per_s2_normalized": 337.7654040277713,
+      "controller_interval_s": 0.02,
+      "output": "body_roll",
+      "phase_spacing_s": 0.00025
+    },
+    {
+      "81_phase_remainder": 9.781748661101271e-06,
+      "M_y_per_s2_normalized": 1252.0638286209626,
+      "controller_interval_s": 0.02,
+      "output": "front_tyre_slip",
+      "phase_spacing_s": 0.00025
+    },
+    {
+      "81_phase_remainder": 6.658539899600255e-06,
+      "M_y_per_s2_normalized": 852.2931071488325,
+      "controller_interval_s": 0.02,
+      "output": "rear_tyre_slip",
+      "phase_spacing_s": 0.00025
+    }
+  ],
+  "phase_grid_end_s": 0.02,
+  "phase_grid_includes_both_endpoints": true,
+  "phase_grid_start_s": 0.0,
+  "phase_spacing_s": 0.00025,
+  "phases": 81,
+  "scope": "reconstruction of the archived linear-model componentwise intersample remainder; binary64 numerical evidence, not interval verification",
+  "source_inputs": [
+    "certified_aarb_v5_rear_audit/outputs/error_budget/error_budget.json",
+    "certified_aarb_v4/outputs/fixed_rear_protected_coefficients.csv"
+  ],
+  "status": "PASS",
+  "uniform_start_bound_method": "componentwise support LPs over the full steering polytope; time invariance and zero-knot padding map any earlier admissible interval-start history into the terminal interval support problem"
+}

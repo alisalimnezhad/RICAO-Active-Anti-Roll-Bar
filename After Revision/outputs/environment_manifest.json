@@ -1,0 +1,10 @@
+{
+  "python": "3.13.15",
+  "numpy": "2.4.1",
+  "scipy": "1.17.0",
+  "matplotlib": "3.10.8",
+  "pdflatex": "pdfTeX 3.141592653-2.6-1.40.28 (TeX Live 2025)",
+  "os": "Linux-6.18.64-x86_64-with-glibc2.43",
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "logical_cpu_count": 5
+}

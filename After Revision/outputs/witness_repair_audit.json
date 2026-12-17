@@ -1,0 +1,28 @@
+{
+  "input_artifact": "certified_aarb_v5_rear_audit/outputs/error_budget/error_budget.json",
+  "polytope": "|w_k| <= 1 and |w_k-w_{k-1}| <= 0.05 for all adjacent knots",
+  "repair_method": "clip to the amplitude box, then uniformly contract toward zero until all FOH adjacent-rate constraints pass in binary64",
+  "row": {
+    "archived_feasible_lower": 0.017327033466408123,
+    "archived_reconstruction_difference": 0.0,
+    "objective_reduction": 5.065392549852277e-16,
+    "payload_height_m": 1.475,
+    "payload_mass_fraction": 0.05,
+    "phase_time_s": 0.0015,
+    "rate_step_limit": 0.05,
+    "raw_max_box_violation": 2.220446049250313e-16,
+    "raw_max_rate_violation": 4.163336342344337e-17,
+    "raw_objective_binary64": 0.017327033466408123,
+    "raw_objective_exact_fraction": "12364984268184970409635243190930536205936217/713623846352979940529142984724747568191373312",
+    "repair_scale": 0.9999999999999708,
+    "repaired_max_box_violation": 0.0,
+    "repaired_max_rate_violation": 0.0,
+    "repaired_objective_binary64": 0.017327033466407616,
+    "repaired_objective_exact_fraction": "98919874145476874849080058175115662702318297/5708990770823839524233143877797980545530986496",
+    "sample_count": 200,
+    "scope": "witness feasibility and objective only; not a complete interval-arithmetic upper/lower-bound audit",
+    "source_case": "archived 81-phase limiting rear baseline feasible witness",
+    "speed_kmh": 75.0
+  },
+  "status": "PASS"
+}

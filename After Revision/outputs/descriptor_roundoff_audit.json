@@ -1,0 +1,88 @@
+{
+  "descriptor_E_condition_number_2": 9011616883440382.0,
+  "descriptor_E_condition_number_infinity": 1.1143038721554878e+16,
+  "descriptor_E_state_and_row_scaled_condition_number_2": 1007.6888506085987,
+  "descriptor_E_state_and_row_scaled_condition_number_infinity": 1120.2852478735285,
+  "descriptor_solve_A_relative_forward_deviation_from_interval": 1.9377997720881716e-17,
+  "descriptor_solve_interval_check": {
+    "A_contains_numpy_solve": false,
+    "A_max_interval_width": 9.183549615799121e-41,
+    "B_contains_numpy_solve": true,
+    "B_max_interval_width": 0.0,
+    "D_contains_numpy_solve": false,
+    "D_max_interval_width": 2.8698592549372254e-42
+  },
+  "descriptor_solve_relative_infinity_residual": 1.34333440832618e-16,
+  "foh_zoh_exponential_interval_encloses_scipy_result": false,
+  "foh_zoh_exponential_max_difference_mpmath_high_precision_vs_scipy": 4.76837158203125e-06,
+  "foh_zoh_exponential_max_interval_entry_width": 3.587324068671532e-42,
+  "foh_zoh_exponential_relative_infinity_error_mpmath_vs_scipy": 7.875000082705415e-15,
+  "held_interval_s": 0.02,
+  "intersample_J_infinity_norm_per_s": 147.8,
+  "intersample_exp_abs_J_interval_max_entry_width": 3.741870594129074e-50,
+  "intersample_rear_output": {
+    "M_y_interval": {
+      "lower": 5549.517134160686,
+      "upper": 5549.517134160686,
+      "width": 5.254869241218064e-46
+    },
+    "archived_remainder": 4.3355602610630335e-05,
+    "remainder_interval": {
+      "lower": 4.3355602610630355e-05,
+      "upper": 4.3355602610630355e-05,
+      "width": 4.4861468217489856e-54
+    }
+  },
+  "interval_precision_decimal_digits": 50,
+  "limitations": [
+    "mpmath interval operations enclose arithmetic on the represented inputs, not uncertainty or prior rounding in physical-parameter assembly",
+    "support LP map rows are archived binary64 lifted maps; their full construction-error enclosure is not included",
+    "vbar interval bounds use those rounded maps and do not prove the original matrix-exponential recurrence was outward rounded",
+    "no nonlinear plant, observer, sampling jitter, or intermediate-parameter enclosure is included"
+  ],
+  "limiting_plant": {
+    "mass_fraction": 0.05,
+    "payload_height": 1.475,
+    "set": "structured",
+    "speed_kmh": 75.0
+  },
+  "one_sided_rear_margin_interval": {
+    "lower": 5.821289722358338e-05,
+    "upper": 5.821289722358338e-05,
+    "width": 1.2977199260732066e-52
+  },
+  "one_sided_rear_margin_lower_positive": true,
+  "repaired_witness": {
+    "baseline_lower_interval": {
+      "lower": 0.017327033466407613,
+      "upper": 0.017327033466407613,
+      "width": 0.0
+    },
+    "exact_polytope_feasible_under_interval_check": true,
+    "repaired_witness_value": 0.017327033466408123
+  },
+  "scope": "directed-rounding checks for the limiting rounded model, support arithmetic, repaired witness, and interval exponential; not an end-to-end proof for model assembly, generated lifted-map errors, or physical parameter uncertainty",
+  "status": "PARTIAL",
+  "support_roundoff": {
+    "archived_corrected_support_upper": 0.0172254649665734,
+    "bTy_float": -0.010408672570219784,
+    "bTy_gamma_bound": 1.8489516709190978e-15,
+    "bTy_interval": {
+      "lower": -0.010408672570219782,
+      "upper": -0.010408672570219782,
+      "width": 1.044048714879764e-52
+    },
+    "corrected_support_upper_interval": {
+      "lower": 0.0172254649665734,
+      "upper": 0.0172254649665734,
+      "width": 1.2528584578557167e-52
+    },
+    "residual_gamma_bound": 1.0676802140472227e-13,
+    "residual_l1_float": 0.006816792396353617,
+    "residual_l1_interval": {
+      "lower": 0.006816792396353618,
+      "upper": 0.006816792396353618,
+      "width": 0.0
+    }
+  }
+}
