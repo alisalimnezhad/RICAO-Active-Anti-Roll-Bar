@@ -1,0 +1,814 @@
+{
+  "rows": [
+    {
+      "controller": "fixed_5pct_rear_reserve",
+      "moment_arm_m": 0.4,
+      "payload_case": "nominal",
+      "spectral_radius": 0.9891658717296277,
+      "speed_kmh": 50.0,
+      "stable": true,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "matched_sampled_LQR",
+      "moment_arm_m": 0.4,
+      "payload_case": "nominal",
+      "spectral_radius": 0.8787319934942508,
+      "speed_kmh": 50.0,
+      "stable": true,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "fixed_5pct_rear_reserve",
+      "moment_arm_m": 0.4,
+      "payload_case": "payload-low",
+      "spectral_radius": 0.9951695419745276,
+      "speed_kmh": 50.0,
+      "stable": true,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "matched_sampled_LQR",
+      "moment_arm_m": 0.4,
+      "payload_case": "payload-low",
+      "spectral_radius": 0.8855973639759482,
+      "speed_kmh": 50.0,
+      "stable": true,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "fixed_5pct_rear_reserve",
+      "moment_arm_m": 0.4,
+      "payload_case": "payload-high",
+      "spectral_radius": 0.9992382041546746,
+      "speed_kmh": 50.0,
+      "stable": true,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "matched_sampled_LQR",
+      "moment_arm_m": 0.4,
+      "payload_case": "payload-high",
+      "spectral_radius": 0.8913352475815761,
+      "speed_kmh": 50.0,
+      "stable": true,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "fixed_5pct_rear_reserve",
+      "moment_arm_m": 0.4,
+      "payload_case": "nominal",
+      "spectral_radius": 0.9754694048592192,
+      "speed_kmh": 62.5,
+      "stable": true,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "matched_sampled_LQR",
+      "moment_arm_m": 0.4,
+      "payload_case": "nominal",
+      "spectral_radius": 0.8781427471077171,
+      "speed_kmh": 62.5,
+      "stable": true,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "fixed_5pct_rear_reserve",
+      "moment_arm_m": 0.4,
+      "payload_case": "payload-low",
+      "spectral_radius": 0.9827110471560834,
+      "speed_kmh": 62.5,
+      "stable": true,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "matched_sampled_LQR",
+      "moment_arm_m": 0.4,
+      "payload_case": "payload-low",
+      "spectral_radius": 0.8822551793516334,
+      "speed_kmh": 62.5,
+      "stable": true,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "fixed_5pct_rear_reserve",
+      "moment_arm_m": 0.4,
+      "payload_case": "payload-high",
+      "spectral_radius": 0.9866033237474559,
+      "speed_kmh": 62.5,
+      "stable": true,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "matched_sampled_LQR",
+      "moment_arm_m": 0.4,
+      "payload_case": "payload-high",
+      "spectral_radius": 0.88950170791721,
+      "speed_kmh": 62.5,
+      "stable": true,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "fixed_5pct_rear_reserve",
+      "moment_arm_m": 0.4,
+      "payload_case": "nominal",
+      "spectral_radius": 0.965900211690233,
+      "speed_kmh": 75.0,
+      "stable": true,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "matched_sampled_LQR",
+      "moment_arm_m": 0.4,
+      "payload_case": "nominal",
+      "spectral_radius": 0.8887796608733557,
+      "speed_kmh": 75.0,
+      "stable": true,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "fixed_5pct_rear_reserve",
+      "moment_arm_m": 0.4,
+      "payload_case": "payload-low",
+      "spectral_radius": 0.9740432306242167,
+      "speed_kmh": 75.0,
+      "stable": true,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "matched_sampled_LQR",
+      "moment_arm_m": 0.4,
+      "payload_case": "payload-low",
+      "spectral_radius": 0.9014537634516003,
+      "speed_kmh": 75.0,
+      "stable": true,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "fixed_5pct_rear_reserve",
+      "moment_arm_m": 0.4,
+      "payload_case": "payload-high",
+      "spectral_radius": 0.9778009714570911,
+      "speed_kmh": 75.0,
+      "stable": true,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "matched_sampled_LQR",
+      "moment_arm_m": 0.4,
+      "payload_case": "payload-high",
+      "spectral_radius": 0.8954842711900153,
+      "speed_kmh": 75.0,
+      "stable": true,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "fixed_5pct_rear_reserve",
+      "moment_arm_m": 0.45,
+      "payload_case": "nominal",
+      "spectral_radius": 0.9315054610022018,
+      "speed_kmh": 50.0,
+      "stable": true,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "matched_sampled_LQR",
+      "moment_arm_m": 0.45,
+      "payload_case": "nominal",
+      "spectral_radius": 0.8787358208223929,
+      "speed_kmh": 50.0,
+      "stable": true,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "fixed_5pct_rear_reserve",
+      "moment_arm_m": 0.45,
+      "payload_case": "payload-low",
+      "spectral_radius": 0.9395287793581126,
+      "speed_kmh": 50.0,
+      "stable": true,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "matched_sampled_LQR",
+      "moment_arm_m": 0.45,
+      "payload_case": "payload-low",
+      "spectral_radius": 0.8856053089446425,
+      "speed_kmh": 50.0,
+      "stable": true,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "fixed_5pct_rear_reserve",
+      "moment_arm_m": 0.45,
+      "payload_case": "payload-high",
+      "spectral_radius": 0.9448742066031168,
+      "speed_kmh": 50.0,
+      "stable": true,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "matched_sampled_LQR",
+      "moment_arm_m": 0.45,
+      "payload_case": "payload-high",
+      "spectral_radius": 0.8913426842228069,
+      "speed_kmh": 50.0,
+      "stable": true,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "fixed_5pct_rear_reserve",
+      "moment_arm_m": 0.45,
+      "payload_case": "nominal",
+      "spectral_radius": 0.9130665866082842,
+      "speed_kmh": 62.5,
+      "stable": true,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "matched_sampled_LQR",
+      "moment_arm_m": 0.45,
+      "payload_case": "nominal",
+      "spectral_radius": 0.8781426234657311,
+      "speed_kmh": 62.5,
+      "stable": true,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "fixed_5pct_rear_reserve",
+      "moment_arm_m": 0.45,
+      "payload_case": "payload-low",
+      "spectral_radius": 0.9228755428212171,
+      "speed_kmh": 62.5,
+      "stable": true,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "matched_sampled_LQR",
+      "moment_arm_m": 0.45,
+      "payload_case": "payload-low",
+      "spectral_radius": 0.8822634707859798,
+      "speed_kmh": 62.5,
+      "stable": true,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "fixed_5pct_rear_reserve",
+      "moment_arm_m": 0.45,
+      "payload_case": "payload-high",
+      "spectral_radius": 0.928028951557966,
+      "speed_kmh": 62.5,
+      "stable": true,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "matched_sampled_LQR",
+      "moment_arm_m": 0.45,
+      "payload_case": "payload-high",
+      "spectral_radius": 0.8895084949270711,
+      "speed_kmh": 62.5,
+      "stable": true,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "fixed_5pct_rear_reserve",
+      "moment_arm_m": 0.45,
+      "payload_case": "nominal",
+      "spectral_radius": 0.9001055699526735,
+      "speed_kmh": 75.0,
+      "stable": true,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "matched_sampled_LQR",
+      "moment_arm_m": 0.45,
+      "payload_case": "nominal",
+      "spectral_radius": 0.888789015777381,
+      "speed_kmh": 75.0,
+      "stable": true,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "fixed_5pct_rear_reserve",
+      "moment_arm_m": 0.45,
+      "payload_case": "payload-low",
+      "spectral_radius": 0.9112296376019594,
+      "speed_kmh": 75.0,
+      "stable": true,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "matched_sampled_LQR",
+      "moment_arm_m": 0.45,
+      "payload_case": "payload-low",
+      "spectral_radius": 0.9014559721814747,
+      "speed_kmh": 75.0,
+      "stable": true,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "fixed_5pct_rear_reserve",
+      "moment_arm_m": 0.45,
+      "payload_case": "payload-high",
+      "spectral_radius": 0.916233209868139,
+      "speed_kmh": 75.0,
+      "stable": true,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "matched_sampled_LQR",
+      "moment_arm_m": 0.45,
+      "payload_case": "payload-high",
+      "spectral_radius": 0.8954897039102401,
+      "speed_kmh": 75.0,
+      "stable": true,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "fixed_5pct_rear_reserve",
+      "moment_arm_m": 0.5,
+      "payload_case": "nominal",
+      "spectral_radius": 0.8771422719147295,
+      "speed_kmh": 50.0,
+      "stable": true,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "matched_sampled_LQR",
+      "moment_arm_m": 0.5,
+      "payload_case": "nominal",
+      "spectral_radius": 0.878739675172258,
+      "speed_kmh": 50.0,
+      "stable": true,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "fixed_5pct_rear_reserve",
+      "moment_arm_m": 0.5,
+      "payload_case": "payload-low",
+      "spectral_radius": 0.8847729543788916,
+      "speed_kmh": 50.0,
+      "stable": true,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "matched_sampled_LQR",
+      "moment_arm_m": 0.5,
+      "payload_case": "payload-low",
+      "spectral_radius": 0.885613158911078,
+      "speed_kmh": 50.0,
+      "stable": true,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "fixed_5pct_rear_reserve",
+      "moment_arm_m": 0.5,
+      "payload_case": "payload-high",
+      "spectral_radius": 0.8909930687369927,
+      "speed_kmh": 50.0,
+      "stable": true,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "matched_sampled_LQR",
+      "moment_arm_m": 0.5,
+      "payload_case": "payload-high",
+      "spectral_radius": 0.8913501135926604,
+      "speed_kmh": 50.0,
+      "stable": true,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "fixed_5pct_rear_reserve",
+      "moment_arm_m": 0.5,
+      "payload_case": "nominal",
+      "spectral_radius": 0.8773332165311422,
+      "speed_kmh": 62.5,
+      "stable": true,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "matched_sampled_LQR",
+      "moment_arm_m": 0.5,
+      "payload_case": "nominal",
+      "spectral_radius": 0.8781436010169661,
+      "speed_kmh": 62.5,
+      "stable": true,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "fixed_5pct_rear_reserve",
+      "moment_arm_m": 0.5,
+      "payload_case": "payload-low",
+      "spectral_radius": 0.8821415792429212,
+      "speed_kmh": 62.5,
+      "stable": true,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "matched_sampled_LQR",
+      "moment_arm_m": 0.5,
+      "payload_case": "payload-low",
+      "spectral_radius": 0.8822723568858821,
+      "speed_kmh": 62.5,
+      "stable": true,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "fixed_5pct_rear_reserve",
+      "moment_arm_m": 0.5,
+      "payload_case": "payload-high",
+      "spectral_radius": 0.8897017906340187,
+      "speed_kmh": 62.5,
+      "stable": true,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "matched_sampled_LQR",
+      "moment_arm_m": 0.5,
+      "payload_case": "payload-high",
+      "spectral_radius": 0.8895158926339134,
+      "speed_kmh": 62.5,
+      "stable": true,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "fixed_5pct_rear_reserve",
+      "moment_arm_m": 0.5,
+      "payload_case": "nominal",
+      "spectral_radius": 0.8879982378435359,
+      "speed_kmh": 75.0,
+      "stable": true,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "matched_sampled_LQR",
+      "moment_arm_m": 0.5,
+      "payload_case": "nominal",
+      "spectral_radius": 0.8887966985469223,
+      "speed_kmh": 75.0,
+      "stable": true,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "fixed_5pct_rear_reserve",
+      "moment_arm_m": 0.5,
+      "payload_case": "payload-low",
+      "spectral_radius": 0.901008472346091,
+      "speed_kmh": 75.0,
+      "stable": true,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "matched_sampled_LQR",
+      "moment_arm_m": 0.5,
+      "payload_case": "payload-low",
+      "spectral_radius": 0.9014578214881236,
+      "speed_kmh": 75.0,
+      "stable": true,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "fixed_5pct_rear_reserve",
+      "moment_arm_m": 0.5,
+      "payload_case": "payload-high",
+      "spectral_radius": 0.8946088687544196,
+      "speed_kmh": 75.0,
+      "stable": true,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "matched_sampled_LQR",
+      "moment_arm_m": 0.5,
+      "payload_case": "payload-high",
+      "spectral_radius": 0.8954940675953179,
+      "speed_kmh": 75.0,
+      "stable": true,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "fixed_5pct_rear_reserve",
+      "moment_arm_m": 0.55,
+      "payload_case": "nominal",
+      "spectral_radius": 0.8708046779838094,
+      "speed_kmh": 50.0,
+      "stable": true,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "matched_sampled_LQR",
+      "moment_arm_m": 0.55,
+      "payload_case": "nominal",
+      "spectral_radius": 1.0529037740671394,
+      "speed_kmh": 50.0,
+      "stable": false,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "fixed_5pct_rear_reserve",
+      "moment_arm_m": 0.55,
+      "payload_case": "payload-low",
+      "spectral_radius": 0.8779578494629533,
+      "speed_kmh": 50.0,
+      "stable": true,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "matched_sampled_LQR",
+      "moment_arm_m": 0.55,
+      "payload_case": "payload-low",
+      "spectral_radius": 0.8856212319912491,
+      "speed_kmh": 50.0,
+      "stable": true,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "fixed_5pct_rear_reserve",
+      "moment_arm_m": 0.55,
+      "payload_case": "payload-high",
+      "spectral_radius": 0.8851611176357992,
+      "speed_kmh": 50.0,
+      "stable": true,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "matched_sampled_LQR",
+      "moment_arm_m": 0.55,
+      "payload_case": "payload-high",
+      "spectral_radius": 0.8913577069852866,
+      "speed_kmh": 50.0,
+      "stable": true,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "fixed_5pct_rear_reserve",
+      "moment_arm_m": 0.55,
+      "payload_case": "nominal",
+      "spectral_radius": 0.8690111922181156,
+      "speed_kmh": 62.5,
+      "stable": true,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "matched_sampled_LQR",
+      "moment_arm_m": 0.55,
+      "payload_case": "nominal",
+      "spectral_radius": 1.096895963171796,
+      "speed_kmh": 62.5,
+      "stable": false,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "fixed_5pct_rear_reserve",
+      "moment_arm_m": 0.55,
+      "payload_case": "payload-low",
+      "spectral_radius": 0.8827650168675464,
+      "speed_kmh": 62.5,
+      "stable": true,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "matched_sampled_LQR",
+      "moment_arm_m": 0.55,
+      "payload_case": "payload-low",
+      "spectral_radius": 0.890433944515751,
+      "speed_kmh": 62.5,
+      "stable": true,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "fixed_5pct_rear_reserve",
+      "moment_arm_m": 0.55,
+      "payload_case": "payload-high",
+      "spectral_radius": 0.8828771611423156,
+      "speed_kmh": 62.5,
+      "stable": true,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "matched_sampled_LQR",
+      "moment_arm_m": 0.55,
+      "payload_case": "payload-high",
+      "spectral_radius": 0.8895243322395605,
+      "speed_kmh": 62.5,
+      "stable": true,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "fixed_5pct_rear_reserve",
+      "moment_arm_m": 0.55,
+      "payload_case": "nominal",
+      "spectral_radius": 0.8961676137319424,
+      "speed_kmh": 75.0,
+      "stable": true,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "matched_sampled_LQR",
+      "moment_arm_m": 0.55,
+      "payload_case": "nominal",
+      "spectral_radius": 1.1272058325269096,
+      "speed_kmh": 75.0,
+      "stable": false,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "fixed_5pct_rear_reserve",
+      "moment_arm_m": 0.55,
+      "payload_case": "payload-low",
+      "spectral_radius": 0.9054538880740809,
+      "speed_kmh": 75.0,
+      "stable": true,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "matched_sampled_LQR",
+      "moment_arm_m": 0.55,
+      "payload_case": "payload-low",
+      "spectral_radius": 0.9191307489010333,
+      "speed_kmh": 75.0,
+      "stable": true,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "fixed_5pct_rear_reserve",
+      "moment_arm_m": 0.55,
+      "payload_case": "payload-high",
+      "spectral_radius": 0.9007553583761438,
+      "speed_kmh": 75.0,
+      "stable": true,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "matched_sampled_LQR",
+      "moment_arm_m": 0.55,
+      "payload_case": "payload-high",
+      "spectral_radius": 0.9064193376822895,
+      "speed_kmh": 75.0,
+      "stable": true,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "fixed_5pct_rear_reserve",
+      "moment_arm_m": 0.6,
+      "payload_case": "nominal",
+      "spectral_radius": 0.8642914853237409,
+      "speed_kmh": 50.0,
+      "stable": true,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "matched_sampled_LQR",
+      "moment_arm_m": 0.6,
+      "payload_case": "nominal",
+      "spectral_radius": 1.3514395759683349,
+      "speed_kmh": 50.0,
+      "stable": false,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "fixed_5pct_rear_reserve",
+      "moment_arm_m": 0.6,
+      "payload_case": "payload-low",
+      "spectral_radius": 0.8702783227888026,
+      "speed_kmh": 50.0,
+      "stable": true,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "matched_sampled_LQR",
+      "moment_arm_m": 0.6,
+      "payload_case": "payload-low",
+      "spectral_radius": 1.1410400738314144,
+      "speed_kmh": 50.0,
+      "stable": false,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "fixed_5pct_rear_reserve",
+      "moment_arm_m": 0.6,
+      "payload_case": "payload-high",
+      "spectral_radius": 0.8793305221226235,
+      "speed_kmh": 50.0,
+      "stable": true,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "matched_sampled_LQR",
+      "moment_arm_m": 0.6,
+      "payload_case": "payload-high",
+      "spectral_radius": 1.126525335060283,
+      "speed_kmh": 50.0,
+      "stable": false,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "fixed_5pct_rear_reserve",
+      "moment_arm_m": 0.6,
+      "payload_case": "nominal",
+      "spectral_radius": 0.8790446968705543,
+      "speed_kmh": 62.5,
+      "stable": true,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "matched_sampled_LQR",
+      "moment_arm_m": 0.6,
+      "payload_case": "nominal",
+      "spectral_radius": 1.397706373732282,
+      "speed_kmh": 62.5,
+      "stable": false,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "fixed_5pct_rear_reserve",
+      "moment_arm_m": 0.6,
+      "payload_case": "payload-low",
+      "spectral_radius": 0.8891121240614003,
+      "speed_kmh": 62.5,
+      "stable": true,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "matched_sampled_LQR",
+      "moment_arm_m": 0.6,
+      "payload_case": "payload-low",
+      "spectral_radius": 1.1836011330161937,
+      "speed_kmh": 62.5,
+      "stable": false,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "fixed_5pct_rear_reserve",
+      "moment_arm_m": 0.6,
+      "payload_case": "payload-high",
+      "spectral_radius": 0.8805936942413776,
+      "speed_kmh": 62.5,
+      "stable": true,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "matched_sampled_LQR",
+      "moment_arm_m": 0.6,
+      "payload_case": "payload-high",
+      "spectral_radius": 1.1701801405406032,
+      "speed_kmh": 62.5,
+      "stable": false,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "fixed_5pct_rear_reserve",
+      "moment_arm_m": 0.6,
+      "payload_case": "nominal",
+      "spectral_radius": 0.9007026859743369,
+      "speed_kmh": 75.0,
+      "stable": true,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "matched_sampled_LQR",
+      "moment_arm_m": 0.6,
+      "payload_case": "nominal",
+      "spectral_radius": 1.4296618903350855,
+      "speed_kmh": 75.0,
+      "stable": false,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "fixed_5pct_rear_reserve",
+      "moment_arm_m": 0.6,
+      "payload_case": "payload-low",
+      "spectral_radius": 0.9086154174237937,
+      "speed_kmh": 75.0,
+      "stable": true,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "matched_sampled_LQR",
+      "moment_arm_m": 0.6,
+      "payload_case": "payload-low",
+      "spectral_radius": 1.212859414977908,
+      "speed_kmh": 75.0,
+      "stable": false,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "fixed_5pct_rear_reserve",
+      "moment_arm_m": 0.6,
+      "payload_case": "payload-high",
+      "spectral_radius": 0.9053397802200996,
+      "speed_kmh": 75.0,
+      "stable": true,
+      "support_lp": "not_run_stability_screen_only"
+    },
+    {
+      "controller": "matched_sampled_LQR",
+      "moment_arm_m": 0.6,
+      "payload_case": "payload-high",
+      "spectral_radius": 1.2002079799771899,
+      "speed_kmh": 75.0,
+      "stable": false,
+      "support_lp": "not_run_stability_screen_only"
+    }
+  ]
+}

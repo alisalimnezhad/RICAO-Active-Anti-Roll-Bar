@@ -1,0 +1,24 @@
+\scriptsize
+\begin{longtable}{@{}llrrrrrl@{}}
+\caption{Effect of expanding road-wheel amplitude or rate limits at the nominal plant.}\label{tab:step2b-domain} \\
+\toprule
+Steering family & Controller & $\eta$ & $U_F$ & $U_R$ & $I_{\max}$ (mA) & Max utilization & Limiting normalized output \\
+\midrule
+\endfirsthead
+\toprule
+Steering family & Controller & $\eta$ & $U_F$ & $U_R$ & $I_{\max}$ (mA) & Max utilization & Limiting normalized output \\
+\midrule
+\endhead
+\midrule
+\multicolumn{8}{r}{Continued on next page}\\
+\endfoot
+\bottomrule
+\endlastfoot
+declared 2deg/5deg\_s & Sampled LQR baseline & 0.05 & 0.152022 & 0.0206255 & 5.27355 & 0.745292 & front\_tyre\_slip \\
+declared 2deg/5deg\_s & Fixed 5\% rear-reserve FIR & 0.05 & 0.0546451 & 0.01953 & 19.3812 & 0.969062 & front\_current \\
+amplitude 3deg, rate 5deg\_s & Sampled LQR baseline & 0.0333333 & 0.227758 & 0.0307873 & 5.64412 & 1.10896 & front\_tyre\_slip \\
+amplitude 3deg, rate 5deg\_s & Fixed 5\% rear-reserve FIR & 0.0333333 & 0.122473 & 0.0263031 & 14.1945 & 1.10663 & front\_tyre\_slip \\
+amplitude 2deg, rate 7.5deg\_s & Sampled LQR baseline & 0.075 & 0.152283 & 0.0207497 & 7.52866 & 0.754272 & front\_tyre\_slip \\
+amplitude 2deg, rate 7.5deg\_s & Fixed 5\% rear-reserve FIR & 0.075 & 0.0655898 & 0.0246719 & 28.5253 & 1.42627 & front\_current \\
+\bottomrule
+\end{longtable}

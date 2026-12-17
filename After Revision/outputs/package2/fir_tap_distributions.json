@@ -1,0 +1,279 @@
+{
+  "coefficients": {
+    "baseline_log_multiscale": [
+      [
+        -0.29461321378888716,
+        -3.823067333788686,
+        -1.8512566402401502,
+        -0.1025129022826702,
+        -0.007485682473786085,
+        0.0011019167963418862
+      ],
+      [
+        3.032371399455789,
+        -2.6548448663448774,
+        -0.8970260915608772,
+        -0.03258423814584475,
+        0.003869390687997307,
+        0.0003741431832217629
+      ]
+    ],
+    "uniform_long": [
+      [
+        -2.1827488648947995,
+        -0.05961607908769713,
+        -0.011523974788812941,
+        -0.0009015419744787771,
+        -0.0009898315419471526,
+        -0.0006582353908997263
+      ],
+      [
+        -0.030285324189985696,
+        -0.07499024787618377,
+        -0.012484803997555718,
+        -0.0065644807870865254,
+        -0.004227648702052074,
+        0.00015901905548810802
+      ]
+    ],
+    "uniform_medium": [
+      [
+        -2.0837713366836037,
+        -0.09214601334869124,
+        -0.03880985863966677,
+        -0.019974681964813536,
+        -0.01154428641606203,
+        -0.008859342829376681
+      ],
+      [
+        -0.01142209635781262,
+        -0.011889643193012894,
+        -0.048472671076941864,
+        -0.02674982987256429,
+        -0.01580805870056072,
+        -0.011509802230299735
+      ]
+    ],
+    "uniform_short": [
+      [
+        -1.9575973893723362,
+        -0.10809242425357547,
+        -0.06378557654983448,
+        -0.03670720186476631,
+        -0.02449076171950679,
+        -0.06218342545903806
+      ],
+      [
+        -0.016312355639772826,
+        0.05855952557413138,
+        -0.02412477095070616,
+        -0.03227603099994722,
+        -0.028197291121902023,
+        -0.08364076329031071
+      ]
+    ]
+  },
+  "protocol": {
+    "amplitude_deg": 2.0,
+    "authority_mA_per_channel": 20.0,
+    "nominal_speed_kmh": 70.0,
+    "objective": "minimize front LTR upper bound",
+    "other_output_caps": "0.980 normalized; current caps 0.985 normalized, with 20 mA reference current",
+    "rate_deg_s": 5.0,
+    "rear_protection": "grid support cap = sampled-LQR feasible rear lower minus 5% of that lower",
+    "screen_phases": 9,
+    "six_locations_yield_12_coefficients": true,
+    "solver": "existing finite-scenario exchange LP (SciPy HiGHS)",
+    "verification_phases": 41
+  },
+  "rows": [
+    {
+      "U_front": 0.05214588662339907,
+      "U_rear": 0.01965149339077084,
+      "baseline_rear_feasible_lower": 0.02050513509045661,
+      "baseline_rear_phase_grid_upper": 0.020505135090489717,
+      "coefficient_count_two_channels": 12,
+      "delays_s": [
+        0.0,
+        0.04,
+        0.1,
+        0.2,
+        0.4,
+        0.8
+      ],
+      "delays_samples": [
+        0,
+        2,
+        5,
+        10,
+        20,
+        40
+      ],
+      "design_gamma": 0.052066267384189756,
+      "exchange_iterations": 79,
+      "exchange_scenarios": 109,
+      "front_peak_current_mA": 19.700000000000117,
+      "intersample_front": 7.474020066446965e-05,
+      "intersample_rear": 0.0001680691423895689,
+      "limiting_output": "rear_current",
+      "max_non_ltr_utilization": 0.9850051117709114,
+      "peak_current_mA": 19.700102235418232,
+      "phase_count": 41,
+      "phase_grid_U_front": 0.0520711464227346,
+      "phase_grid_U_rear": 0.01948342424838127,
+      "rear_design_guard": 0.0010252567545228307,
+      "rear_grid_cap": 0.019479878335966885,
+      "rear_margin_absolute": 0.0008536416996857733,
+      "rear_margin_percent": 4.163063037234369,
+      "rear_peak_current_mA": 19.700102235418232,
+      "six_tap_locations": 6,
+      "spectral_radius": 0.8757552172268749,
+      "stable": true,
+      "synthesis_runtime_s": 51.27441068600001,
+      "synthesis_status": "ok",
+      "tap_distribution": "baseline_log_multiscale",
+      "verified_rear_margin_percent": 4.163063037234369
+    },
+    {
+      "U_front": 0.10930857366142313,
+      "U_rear": 0.019644351520622005,
+      "baseline_rear_feasible_lower": 0.02050513509045661,
+      "baseline_rear_phase_grid_upper": 0.020505135090489717,
+      "coefficient_count_two_channels": 12,
+      "delays_s": [
+        0.0,
+        0.04,
+        0.08,
+        0.12,
+        0.16,
+        0.2
+      ],
+      "delays_samples": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10
+      ],
+      "design_gamma": 0.10919678127524644,
+      "exchange_iterations": 13,
+      "exchange_scenarios": 43,
+      "front_peak_current_mA": 19.699999999999967,
+      "intersample_front": 7.303121950306371e-05,
+      "intersample_rear": 0.00014687662315066754,
+      "limiting_output": "front_current",
+      "max_non_ltr_utilization": 0.9849999999999983,
+      "peak_current_mA": 19.699999999999967,
+      "phase_count": 41,
+      "phase_grid_U_front": 0.10923554244192006,
+      "phase_grid_U_rear": 0.019497474897471338,
+      "rear_design_guard": 0.0010252567545228307,
+      "rear_grid_cap": 0.019479878335966885,
+      "rear_margin_absolute": 0.000860783569834607,
+      "rear_margin_percent": 4.197892703643919,
+      "rear_peak_current_mA": 12.367821913849257,
+      "six_tap_locations": 6,
+      "spectral_radius": 0.8757552172268749,
+      "stable": true,
+      "synthesis_runtime_s": 7.858758324000064,
+      "synthesis_status": "ok",
+      "tap_distribution": "uniform_short",
+      "verified_rear_margin_percent": 4.197892703643919
+    },
+    {
+      "U_front": 0.10926582270340829,
+      "U_rear": 0.019645894455929264,
+      "baseline_rear_feasible_lower": 0.02050513509045661,
+      "baseline_rear_phase_grid_upper": 0.020505135090489717,
+      "coefficient_count_two_channels": 12,
+      "delays_s": [
+        0.0,
+        0.08,
+        0.16,
+        0.24,
+        0.32,
+        0.4
+      ],
+      "delays_samples": [
+        0,
+        4,
+        8,
+        12,
+        16,
+        20
+      ],
+      "design_gamma": 0.10915296086175102,
+      "exchange_iterations": 38,
+      "exchange_scenarios": 69,
+      "front_peak_current_mA": 19.700000000000024,
+      "intersample_front": 7.301162140778087e-05,
+      "intersample_rear": 0.0001466033301986631,
+      "limiting_output": "front_current",
+      "max_non_ltr_utilization": 0.9850000000000012,
+      "peak_current_mA": 19.700000000000024,
+      "phase_count": 41,
+      "phase_grid_U_front": 0.1091928110820005,
+      "phase_grid_U_rear": 0.0194992911257306,
+      "rear_design_guard": 0.0010252567545228307,
+      "rear_grid_cap": 0.019479878335966885,
+      "rear_margin_absolute": 0.000859240634527348,
+      "rear_margin_percent": 4.190368074810934,
+      "rear_peak_current_mA": 12.304193911187642,
+      "six_tap_locations": 6,
+      "spectral_radius": 0.8757552172268749,
+      "stable": true,
+      "synthesis_runtime_s": 21.738537611999845,
+      "synthesis_status": "ok",
+      "tap_distribution": "uniform_medium",
+      "verified_rear_margin_percent": 4.190368074810934
+    },
+    {
+      "U_front": 0.1092519590311462,
+      "U_rear": 0.019645422025515478,
+      "baseline_rear_feasible_lower": 0.02050513509045661,
+      "baseline_rear_phase_grid_upper": 0.020505135090489717,
+      "coefficient_count_two_channels": 12,
+      "delays_s": [
+        0.0,
+        0.16,
+        0.32,
+        0.48,
+        0.64,
+        0.8
+      ],
+      "delays_samples": [
+        0,
+        8,
+        16,
+        24,
+        32,
+        40
+      ],
+      "design_gamma": 0.10913626324807221,
+      "exchange_iterations": 46,
+      "exchange_scenarios": 76,
+      "front_peak_current_mA": 19.700027501346803,
+      "intersample_front": 7.30227058959391e-05,
+      "intersample_rear": 0.00014677297605033678,
+      "limiting_output": "front_current",
+      "max_non_ltr_utilization": 0.9850013750673402,
+      "peak_current_mA": 19.700027501346803,
+      "phase_count": 41,
+      "phase_grid_U_front": 0.10917893632525026,
+      "phase_grid_U_rear": 0.01949864904946514,
+      "rear_design_guard": 0.0010252567545228307,
+      "rear_grid_cap": 0.019479878335966885,
+      "rear_margin_absolute": 0.0008597130649411339,
+      "rear_margin_percent": 4.192672036290348,
+      "rear_peak_current_mA": 12.331680551102831,
+      "six_tap_locations": 6,
+      "spectral_radius": 0.8757552172268749,
+      "stable": true,
+      "synthesis_runtime_s": 26.64365606100023,
+      "synthesis_status": "ok",
+      "tap_distribution": "uniform_long",
+      "verified_rear_margin_percent": 4.192672036290348
+    }
+  ]
+}

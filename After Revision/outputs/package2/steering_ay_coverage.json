@@ -1,0 +1,168 @@
+{
+  "protocol": {
+    "ay_definition": "v*(beta_dot + yaw_rate)",
+    "controller_gain": "frozen nominal sampled-LQR gain",
+    "delta_max_deg": 2.0,
+    "delta_rate_max_deg_s": 5.0,
+    "speed_kmh": [
+      50.0,
+      55.0,
+      60.0,
+      65.0,
+      70.0,
+      75.0
+    ],
+    "transient_method": "41 phase support LP plus matrix-exponential intersample remainder"
+  },
+  "rows": [
+    {
+      "controller": "Sampled LQR baseline",
+      "intersample_correction_m_s2": 0.0005155689136943822,
+      "phase_grid_peak_m_s2": 1.9983449422340989,
+      "spectral_radius": 0.8771422719147295,
+      "speed_kmh": 50.0,
+      "steady_state_peak_abs_g": 0.1900269583829283,
+      "steady_state_peak_abs_m_s2": 1.8641644617365267,
+      "transient_peak_abs_bound_g": 0.20375744252271083,
+      "transient_peak_abs_bound_m_s2": 1.9988605111477933
+    },
+    {
+      "controller": "Fixed 5% rear-reserve FIR",
+      "intersample_correction_m_s2": 0.002107503962972736,
+      "phase_grid_peak_m_s2": 2.1692676310543617,
+      "spectral_radius": 0.8771422719147295,
+      "speed_kmh": 50.0,
+      "steady_state_peak_abs_g": 0.19002695838292852,
+      "steady_state_peak_abs_m_s2": 1.8641644617365287,
+      "transient_peak_abs_bound_g": 0.22134303109249076,
+      "transient_peak_abs_bound_m_s2": 2.1713751350173345
+    },
+    {
+      "controller": "Sampled LQR baseline",
+      "intersample_correction_m_s2": 0.0005320491246620796,
+      "phase_grid_peak_m_s2": 2.370660161837964,
+      "spectral_radius": 0.8775427645184795,
+      "speed_kmh": 55.0,
+      "steady_state_peak_abs_g": 0.22831208688110377,
+      "steady_state_peak_abs_m_s2": 2.239741572303628,
+      "transient_peak_abs_bound_g": 0.24171174423676103,
+      "transient_peak_abs_bound_m_s2": 2.371192210962626
+    },
+    {
+      "controller": "Fixed 5% rear-reserve FIR",
+      "intersample_correction_m_s2": 0.0020939286998950825,
+      "phase_grid_peak_m_s2": 2.545439273237891,
+      "spectral_radius": 0.8775427645184795,
+      "speed_kmh": 55.0,
+      "steady_state_peak_abs_g": 0.22831208688111232,
+      "steady_state_peak_abs_m_s2": 2.239741572303712,
+      "transient_peak_abs_bound_g": 0.2596873804217927,
+      "transient_peak_abs_bound_m_s2": 2.547533201937786
+    },
+    {
+      "controller": "Sampled LQR baseline",
+      "intersample_correction_m_s2": 0.0005578906568582832,
+      "phase_grid_peak_m_s2": 2.773963351057032,
+      "spectral_radius": 0.8775760521846029,
+      "speed_kmh": 60.0,
+      "steady_state_peak_abs_g": 0.26962896352524907,
+      "steady_state_peak_abs_m_s2": 2.6450601321826936,
+      "transient_peak_abs_bound_g": 0.28282581464973394,
+      "transient_peak_abs_bound_m_s2": 2.7745212417138903
+    },
+    {
+      "controller": "Fixed 5% rear-reserve FIR",
+      "intersample_correction_m_s2": 0.0020998056882116506,
+      "phase_grid_peak_m_s2": 2.9512123215618082,
+      "spectral_radius": 0.8775760521846029,
+      "speed_kmh": 60.0,
+      "steady_state_peak_abs_g": 0.2696289635252494,
+      "steady_state_peak_abs_m_s2": 2.6450601321826968,
+      "transient_peak_abs_bound_g": 0.3010511852446503,
+      "transient_peak_abs_bound_m_s2": 2.95331212725002
+    },
+    {
+      "controller": "Sampled LQR baseline",
+      "intersample_correction_m_s2": 0.0005898648280059683,
+      "phase_grid_peak_m_s2": 3.2063772441563567,
+      "spectral_radius": 0.8768053600822826,
+      "speed_kmh": 65.0,
+      "steady_state_peak_abs_g": 0.31382661472793755,
+      "steady_state_peak_abs_m_s2": 3.0786390904810674,
+      "transient_peak_abs_bound_g": 0.32690796217985346,
+      "transient_peak_abs_bound_m_s2": 3.2069671089843625
+    },
+    {
+      "controller": "Fixed 5% rear-reserve FIR",
+      "intersample_correction_m_s2": 0.0021209556293005833,
+      "phase_grid_peak_m_s2": 3.3855791239471507,
+      "spectral_radius": 0.8768053600822826,
+      "speed_kmh": 65.0,
+      "steady_state_peak_abs_g": 0.3138266147279375,
+      "steady_state_peak_abs_m_s2": 3.078639090481067,
+      "transient_peak_abs_bound_g": 0.3453313027091184,
+      "transient_peak_abs_bound_m_s2": 3.3877000795764514
+    },
+    {
+      "controller": "Sampled LQR baseline",
+      "intersample_correction_m_s2": 0.0006336844340467978,
+      "phase_grid_peak_m_s2": 3.6659187175194683,
+      "spectral_radius": 0.8757552172268749,
+      "speed_kmh": 70.0,
+      "steady_state_peak_abs_g": 0.3607474946347591,
+      "steady_state_peak_abs_m_s2": 3.5389329223669868,
+      "transient_peak_abs_bound_g": 0.37375661589740217,
+      "transient_peak_abs_bound_m_s2": 3.666552401953515
+    },
+    {
+      "controller": "Fixed 5% rear-reserve FIR",
+      "intersample_correction_m_s2": 0.002162765773366441,
+      "phase_grid_peak_m_s2": 3.8463936440532165,
+      "spectral_radius": 0.8757552172268749,
+      "speed_kmh": 70.0,
+      "steady_state_peak_abs_g": 0.3607474946347591,
+      "steady_state_peak_abs_m_s2": 3.5389329223669868,
+      "transient_peak_abs_bound_g": 0.3923095218987342,
+      "transient_peak_abs_bound_m_s2": 3.8485564098265828
+    },
+    {
+      "controller": "Sampled LQR baseline",
+      "intersample_correction_m_s2": 0.0006869634009694779,
+      "phase_grid_peak_m_s2": 4.150603790670299,
+      "spectral_radius": 0.8879982378435359,
+      "speed_kmh": 75.0,
+      "steady_state_peak_abs_g": 0.4102287733640046,
+      "steady_state_peak_abs_m_s2": 4.0243442667008855,
+      "transient_peak_abs_bound_g": 0.4231692919542578,
+      "transient_peak_abs_bound_m_s2": 4.151290754071269
+    },
+    {
+      "controller": "Fixed 5% rear-reserve FIR",
+      "intersample_correction_m_s2": 0.0022160979154916744,
+      "phase_grid_peak_m_s2": 4.332130940254976,
+      "spectral_radius": 0.8879982378435359,
+      "speed_kmh": 75.0,
+      "steady_state_peak_abs_g": 0.41022877336400443,
+      "steady_state_peak_abs_m_s2": 4.024344266700884,
+      "transient_peak_abs_bound_g": 0.4418294636259396,
+      "transient_peak_abs_bound_m_s2": 4.334347038170468
+    }
+  ],
+  "steering_ratio_examples": [
+    {
+      "steering_ratio": 18.0,
+      "steering_wheel_angle_deg": 36.0,
+      "steering_wheel_rate_deg_s": 90.0
+    },
+    {
+      "steering_ratio": 20.0,
+      "steering_wheel_angle_deg": 40.0,
+      "steering_wheel_rate_deg_s": 100.0
+    },
+    {
+      "steering_ratio": 22.0,
+      "steering_wheel_angle_deg": 44.0,
+      "steering_wheel_rate_deg_s": 110.0
+    }
+  ]
+}

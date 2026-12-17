@@ -1,0 +1,20 @@
+\scriptsize
+\begin{longtable}{@{}lrrrrrrr@{}}
+\caption{Twelve-second repeated lane-change/reversal trajectory replay (diagnostic, not a family support bound).}\label{tab:step2b-repeated} \\
+\toprule
+Controller & Horizon (s) & Cycles & Peak $|R_F|$ & Peak $|R_R|$ & Peak $|u_F|$ (mA) & Peak $|u_R|$ (mA) & Max utilization \\
+\midrule
+\endfirsthead
+\toprule
+Controller & Horizon (s) & Cycles & Peak $|R_F|$ & Peak $|R_R|$ & Peak $|u_F|$ (mA) & Peak $|u_R|$ (mA) & Max utilization \\
+\midrule
+\endhead
+\midrule
+\multicolumn{8}{r}{Continued on next page}\\
+\endfoot
+\bottomrule
+\endlastfoot
+Sampled LQR baseline & 12 & 3 & 0.15193 & 0.0204912 & 2.45268 & 3.02323 & 0.722566 \\
+Fixed 5\% rear-reserve FIR & 12 & 3 & 0.0545683 & 0.0192229 & 4.78753 & 6.11054 & 0.722604 \\
+\bottomrule
+\end{longtable}

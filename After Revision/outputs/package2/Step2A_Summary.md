@@ -1,0 +1,15 @@
+# Step 2-A Summary
+
+Status: **Executed; finite linear-model sensitivity diagnostics only**
+
+- Actuator arm: at 0.50 m the fixed controller has rho=0.875755, U_F=0.054867, U_R=0.020028, peak current=19.3812 mA, maximum non-LTR utilization=0.9691 and rear margin=2.3271%. The 45 fixed-policy skeleton loops are stable; 12/45 matched-plant sampled-LQR redesigns are unstable.
+- Longitudinal payload: at 70 km/h, mu=0.10, hp=1.80 m, dx=0, the fixed controller has U_F=0.051346 and U_R=0.019749; the table includes the frozen sampled-LQR baseline and all requested offsets/speeds.
+- Lateral payload: at 70 km/h and dy=0.30 m, fixed-controller static roll=-0.113999 deg, (R_F0,R_R0)=(-0.001135,-0.001246), and combined bounds=(0.052483,0.020992).
+- Rear discrepancy: at the original limiting plant (75 km/h, mu=0.05, hp=1.475 m), the 81-phase margins are 0.335966% (original controller) and 5.500302% (redesign). The redesign's minimum across the archived 170-plant bank is 5.147911% at a different plant (mu=0.10, hp=1.80 m). Rear-parameter +/-10% screening spans -54.5128% to +15.6204% for the redesign; all tested loops are stable.
+- Rear gravity sign: for the selected FIR at 41 phases, rho changes from 0.87575522 to 0.87575493; U_F changes 0.054645 to 0.054646, U_R 0.019530 to 0.019565, and peak current 19.3812 to 19.3835 mA. Same-axis free-body torque at 1 mrad is +5.199300 N m; Eq. (10) prints the opposite rear sign. This is a convention inconsistency under shared axes, not a definitive typo claim.
+- Passive-rear reference digitization: 102 recorded vertices over 0.000--10.000 s; median interval 0.082650 s; bounded perturbation changes the model-vs-printed RMS discrepancy to 9.6276--10.9000% (sensitivity range, not a confidence interval).
+- Across all longitudinal payload cases, fixed-policy loops are stable; minimum rear margin is 1.2485% and maximum non-LTR utilization 0.9978. At 70 km/h, mu=0.10, hp=1.80 m and Delta-x=0, U_F=0.051346 and U_R=0.019749 versus frozen sampled-LQR U_F=0.141245 and U_R=0.020897. At Delta-y=0.30 m, static roll is -0.1140 deg, (R_F0,R_R0)=(-0.001135,-0.001246), and the 70-km/h combined bounds are (0.052483,0.020992). Affine superposition excludes wheel-load clipping and nonlinear asymmetric limits.
+- Outputs are saved as JSON/CSV/TeX under `outputs/package2/`; the 600-DPI grayscale figure is `figures/package2_plant_payload_sensitivity.png` with vector PDF companion.
+
+- Clean builds: the manuscript PDF is 24 pages (6,462,508 bytes) and the Supplementary Material PDF is 28 pages (790,224 bytes). Final passes have no fatal errors or unresolved citations/references; nonfatal longtable glue diagnostics remain in existing Package 1 tables and the new skeleton table.
+- Baseline preservation: all 63 SHA-256 entries in `baseline_sha256.txt` pass against `AARB_ARTICLE_1_Submit_Files/`.

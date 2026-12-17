@@ -1,0 +1,277 @@
+{
+  "free_body_check": [
+    {
+      "convention_note": "For x forward, y left, z up, positive roll about +x and gravity -g e_z, a mass at z=+h_u has y=-h_u*phi and M_x=+m*g*h_u*phi. The source rear sign is opposite unless rear phi uses a reversed local axis; the source does not explicitly declare such a reversal.",
+      "front_gravity_torque_same_axis_Nm": 3.670705800000001,
+      "positive_roll_perturbation_rad": 0.001,
+      "rear_gravity_torque_same_axis_Nm": 5.1993,
+      "rear_source_torque_as_printed_Nm": -5.1993,
+      "rear_torque_difference_Nm": 10.3986
+    }
+  ],
+  "nominal_70kmh_rows": [
+    {
+      "U_front": 0.1520224584894911,
+      "U_rear": 0.02062550271527963,
+      "controller": "sampled_LQR_baseline",
+      "delta_U_front_sym_minus_published": 1.2890192941095169e-06,
+      "delta_U_rear_sym_minus_published": 3.935406112421866e-05,
+      "delta_rho_sym_minus_published": -2.921981167025578e-07,
+      "discrete_closed_loop_eigenvalues": [
+        {
+          "abs": 0.8173697457569998,
+          "imag": 0.0,
+          "real": -0.8173697457569998
+        },
+        {
+          "abs": 0.30375715134543113,
+          "imag": 0.11852518253925612,
+          "real": -0.2796787229975265
+        },
+        {
+          "abs": 0.30375715134543113,
+          "imag": -0.11852518253925612,
+          "real": -0.2796787229975265
+        },
+        {
+          "abs": 0.1382099390402221,
+          "imag": 0.1362114518638299,
+          "real": -0.023418531778261847
+        },
+        {
+          "abs": 0.1382099390402221,
+          "imag": -0.1362114518638299,
+          "real": -0.023418531778261847
+        },
+        {
+          "abs": 0.05026904122284648,
+          "imag": 0.0,
+          "real": -0.05026904122284648
+        },
+        {
+          "abs": 0.8741700440022088,
+          "imag": 0.05180686276158547,
+          "real": 0.8726335512697331
+        },
+        {
+          "abs": 0.8741700440022088,
+          "imag": -0.05180686276158547,
+          "real": 0.8726335512697331
+        },
+        {
+          "abs": 0.8757552172268749,
+          "imag": 0.013452142375427597,
+          "real": 0.8756518945137971
+        },
+        {
+          "abs": 0.8757552172268749,
+          "imag": -0.013452142375427597,
+          "real": 0.8756518945137971
+        }
+      ],
+      "feedback_gain_source": "same frozen nominal sampled-LQR gain for sign-isolated comparison",
+      "gravity_sign_convention": "published_rear_minus",
+      "max_non_ltr_utilization": 0.7452915469249326,
+      "peak_current_mA": 5.273551985013796,
+      "spectral_radius": 0.8757552172268749,
+      "stable": true,
+      "support_status": "ok"
+    },
+    {
+      "U_front": 0.05464511843866274,
+      "U_rear": 0.019530004590295136,
+      "controller": "selected_5pct_rear_reserve_FIR_20mA",
+      "delta_U_front_sym_minus_published": 1.1045234081172306e-06,
+      "delta_U_rear_sym_minus_published": 3.4906563538980584e-05,
+      "delta_rho_sym_minus_published": -2.921981167025578e-07,
+      "discrete_closed_loop_eigenvalues": [
+        {
+          "abs": 0.8173697457569998,
+          "imag": 0.0,
+          "real": -0.8173697457569998
+        },
+        {
+          "abs": 0.30375715134543113,
+          "imag": 0.11852518253925612,
+          "real": -0.2796787229975265
+        },
+        {
+          "abs": 0.30375715134543113,
+          "imag": -0.11852518253925612,
+          "real": -0.2796787229975265
+        },
+        {
+          "abs": 0.1382099390402221,
+          "imag": 0.1362114518638299,
+          "real": -0.023418531778261847
+        },
+        {
+          "abs": 0.1382099390402221,
+          "imag": -0.1362114518638299,
+          "real": -0.023418531778261847
+        },
+        {
+          "abs": 0.05026904122284648,
+          "imag": 0.0,
+          "real": -0.05026904122284648
+        },
+        {
+          "abs": 0.8741700440022088,
+          "imag": 0.05180686276158547,
+          "real": 0.8726335512697331
+        },
+        {
+          "abs": 0.8741700440022088,
+          "imag": -0.05180686276158547,
+          "real": 0.8726335512697331
+        },
+        {
+          "abs": 0.8757552172268749,
+          "imag": 0.013452142375427597,
+          "real": 0.8756518945137971
+        },
+        {
+          "abs": 0.8757552172268749,
+          "imag": -0.013452142375427597,
+          "real": 0.8756518945137971
+        }
+      ],
+      "feedback_gain_source": "same frozen nominal sampled-LQR gain for sign-isolated comparison",
+      "gravity_sign_convention": "published_rear_minus",
+      "max_non_ltr_utilization": 0.969062072248873,
+      "peak_current_mA": 19.381241444977462,
+      "spectral_radius": 0.8757552172268749,
+      "stable": true,
+      "support_status": "ok"
+    },
+    {
+      "U_front": 0.15202374750878522,
+      "U_rear": 0.02066485677640385,
+      "controller": "sampled_LQR_baseline",
+      "discrete_closed_loop_eigenvalues": [
+        {
+          "abs": 0.8172698113435095,
+          "imag": 0.0,
+          "real": -0.8172698113435095
+        },
+        {
+          "abs": 0.30313819037280687,
+          "imag": 0.11798862699430099,
+          "real": -0.27923367698488627
+        },
+        {
+          "abs": 0.30313819037280687,
+          "imag": -0.11798862699430099,
+          "real": -0.27923367698488627
+        },
+        {
+          "abs": 0.13817013990659727,
+          "imag": 0.13618627772137998,
+          "real": -0.023329923321859045
+        },
+        {
+          "abs": 0.13817013990659727,
+          "imag": -0.13618627772137998,
+          "real": -0.023329923321859045
+        },
+        {
+          "abs": 0.05026141638537465,
+          "imag": 0.0,
+          "real": -0.05026141638537465
+        },
+        {
+          "abs": 0.874170307512013,
+          "imag": 0.05180664953740114,
+          "real": 0.872633827902263
+        },
+        {
+          "abs": 0.874170307512013,
+          "imag": -0.05180664953740114,
+          "real": 0.872633827902263
+        },
+        {
+          "abs": 0.8757549250287582,
+          "imag": 0.013451747625834357,
+          "real": 0.8756516083454291
+        },
+        {
+          "abs": 0.8757549250287582,
+          "imag": -0.013451747625834357,
+          "real": 0.8756516083454291
+        }
+      ],
+      "feedback_gain_source": "same frozen nominal sampled-LQR gain for sign-isolated comparison",
+      "gravity_sign_convention": "symmetrized_rear_plus",
+      "max_non_ltr_utilization": 0.7452907187675217,
+      "peak_current_mA": 5.273741446265757,
+      "spectral_radius": 0.8757549250287582,
+      "stable": true,
+      "support_status": "ok"
+    },
+    {
+      "U_front": 0.054646222962070855,
+      "U_rear": 0.019564911153834116,
+      "controller": "selected_5pct_rear_reserve_FIR_20mA",
+      "discrete_closed_loop_eigenvalues": [
+        {
+          "abs": 0.8172698113435095,
+          "imag": 0.0,
+          "real": -0.8172698113435095
+        },
+        {
+          "abs": 0.30313819037280687,
+          "imag": 0.11798862699430099,
+          "real": -0.27923367698488627
+        },
+        {
+          "abs": 0.30313819037280687,
+          "imag": -0.11798862699430099,
+          "real": -0.27923367698488627
+        },
+        {
+          "abs": 0.13817013990659727,
+          "imag": 0.13618627772137998,
+          "real": -0.023329923321859045
+        },
+        {
+          "abs": 0.13817013990659727,
+          "imag": -0.13618627772137998,
+          "real": -0.023329923321859045
+        },
+        {
+          "abs": 0.05026141638537465,
+          "imag": 0.0,
+          "real": -0.05026141638537465
+        },
+        {
+          "abs": 0.874170307512013,
+          "imag": 0.05180664953740114,
+          "real": 0.872633827902263
+        },
+        {
+          "abs": 0.874170307512013,
+          "imag": -0.05180664953740114,
+          "real": 0.872633827902263
+        },
+        {
+          "abs": 0.8757549250287582,
+          "imag": 0.013451747625834357,
+          "real": 0.8756516083454291
+        },
+        {
+          "abs": 0.8757549250287582,
+          "imag": -0.013451747625834357,
+          "real": 0.8756516083454291
+        }
+      ],
+      "feedback_gain_source": "same frozen nominal sampled-LQR gain for sign-isolated comparison",
+      "gravity_sign_convention": "symmetrized_rear_plus",
+      "max_non_ltr_utilization": 0.9691735310207986,
+      "peak_current_mA": 19.383470620415974,
+      "spectral_radius": 0.8757549250287582,
+      "stable": true,
+      "support_status": "ok"
+    }
+  ],
+  "source_equation_note": "The local 2017 PDF prints +m_uF*g*h_u*phi_uF and -m_uR*g*h_u*phi_uR on the right side of Eq. (10). This study tests the latter with the same global positive-roll convention and holds the nominal feedback gain fixed."
+}

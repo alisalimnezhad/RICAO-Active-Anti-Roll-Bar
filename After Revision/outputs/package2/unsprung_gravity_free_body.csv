@@ -1,0 +1,2 @@
+positive_roll_perturbation_rad,front_gravity_torque_same_axis_Nm,rear_gravity_torque_same_axis_Nm,rear_source_torque_as_printed_Nm,rear_torque_difference_Nm,convention_note
+0.001,3.670705800000001,5.1993,-5.1993,10.3986,"For x forward, y left, z up, positive roll about +x and gravity -g e_z, a mass at z=+h_u has y=-h_u*phi and M_x=+m*g*h_u*phi. The source rear sign is opposite unless rear phi uses a reversed local axis; the source does not explicitly declare such a reversal."

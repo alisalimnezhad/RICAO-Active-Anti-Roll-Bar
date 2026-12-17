@@ -1,0 +1,22 @@
+\scriptsize
+\begin{longtable}{@{}llrrrrr@{}}
+\caption{Alternative six-location, two-channel FIR tap distributions; exchange synthesis followed by 41-phase verification.}\label{tab:step2b-taps} \\
+\toprule
+Tap distribution & Delays (samples) & $U_F$ & $U_R$ & Rear margin (\%) & Max utilization & LP iterations \\
+\midrule
+\endfirsthead
+\toprule
+Tap distribution & Delays (samples) & $U_F$ & $U_R$ & Rear margin (\%) & Max utilization & LP iterations \\
+\midrule
+\endhead
+\midrule
+\multicolumn{7}{r}{Continued on next page}\\
+\endfoot
+\bottomrule
+\endlastfoot
+baseline\_log\_multiscale & [0, 2, 5, 10, 20, 40] & 0.0521459 & 0.0196515 & 4.16306 & 0.985005 & 79 \\
+uniform\_short & [0, 2, 4, 6, 8, 10] & 0.109309 & 0.0196444 & 4.19789 & 0.985 & 13 \\
+uniform\_medium & [0, 4, 8, 12, 16, 20] & 0.109266 & 0.0196459 & 4.19037 & 0.985 & 38 \\
+uniform\_long & [0, 8, 16, 24, 32, 40] & 0.109252 & 0.0196454 & 4.19267 & 0.985001 & 46 \\
+\bottomrule
+\end{longtable}

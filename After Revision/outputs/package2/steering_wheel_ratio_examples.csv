@@ -1,0 +1,4 @@
+steering_ratio,steering_wheel_angle_deg,steering_wheel_rate_deg_s
+18.0,36.0,90.0
+20.0,40.0,100.0
+22.0,44.0,110.0

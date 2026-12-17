@@ -1,0 +1,22 @@
+\scriptsize
+\begin{longtable}{@{}llrrrrrrrr@{}}
+\caption{Closed-loop sensitivity to the rear unsprung gravity sign; identical nominal gains isolate the plant-equation change.}\label{tab:step2a-gravity-sign}\\
+\toprule
+rear sign & controller & $\rho$ & $U_F$ & $U_R$ & $I_{\max}$ (mA) & max. utilization & $\Delta\rho$ & $\Delta U_F$ & $\Delta U_R$ \\
+\midrule
+\endfirsthead
+\toprule
+rear sign & controller & $\rho$ & $U_F$ & $U_R$ & $I_{\max}$ (mA) & max. utilization & $\Delta\rho$ & $\Delta U_F$ & $\Delta U_R$ \\
+\midrule
+\endhead
+\midrule
+\multicolumn{10}{r}{Continued on next page}\\
+\endfoot
+\bottomrule
+\endlastfoot
+published rear minus & sampled LQR baseline & 0.87576 & 0.15202 & 0.02063 & 5.27355 & 0.74529 & -0.00000 & 0.00000 & 0.00004 \\
+published rear minus & selected 5pct rear reserve FIR 20mA & 0.87576 & 0.05465 & 0.01953 & 19.38124 & 0.96906 & -0.00000 & 0.00000 & 0.00003 \\
+symmetrized rear plus & sampled LQR baseline & 0.87575 & 0.15202 & 0.02066 & 5.27374 & 0.74529 & -- & -- & -- \\
+symmetrized rear plus & selected 5pct rear reserve FIR 20mA & 0.87575 & 0.05465 & 0.01956 & 19.38347 & 0.96917 & -- & -- & -- \\
+\bottomrule
+\end{longtable}

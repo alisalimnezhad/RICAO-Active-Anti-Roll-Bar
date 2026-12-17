@@ -1,0 +1,161 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (TeX Live 2025) (preloaded format=pdflatex)
+ restricted \write18 enabled.
+entering extended mode
+(./Supplementary_Material_Revised_Clean.tex
+LaTeX2e <2025-11-01>
+L3 programming layer <2025-11-06>
+(/usr/local/texlive/2025/texmf-dist/tex/latex/base/article.cls
+Document Class: article 2025/01/22 v1.4n Standard LaTeX document class
+(/usr/local/texlive/2025/texmf-dist/tex/latex/base/size10.clo)) (/usr/local/texlive/2025/texmf-dist/tex/latex/geometry/geometry.sty (/usr/local/texlive/2025/texmf-dist/tex/latex/graphics/keyval.sty) (/usr/local/texlive/2025/texmf-dist/tex/generic/iftex/ifvtex.sty (/usr/local/texlive/2025/texmf-dist/tex/generic/iftex/iftex.sty))) (/usr/local/texlive/2025/texmf-dist/tex/latex/lm/lmodern.sty) (/usr/local/texlive/2025/texmf-dist/tex/latex/microtype/microtype.sty (/usr/local/texlive/2025/texmf-dist/tex/latex/etoolbox/etoolbox.sty) (/usr/local/texlive/2025/texmf-dist/tex/latex/microtype/microtype-pdftex.def) (/usr/local/texlive/2025/texmf-dist/tex/latex/microtype/microtype.cfg)) (/usr/local/texlive/2025/texmf-dist/tex/latex/base/fontenc.sty (/usr/local/texlive/2025/texmf-dist/tex/latex/lm/t1lmr.fd)) (/usr/local/texlive/2025/texmf-dist/tex/latex/amsmath/amsmath.sty
+For additional information on amsmath, use the `?' option.
+(/usr/local/texlive/2025/texmf-dist/tex/latex/amsmath/amstext.sty (/usr/local/texlive/2025/texmf-dist/tex/latex/amsmath/amsgen.sty)) (/usr/local/texlive/2025/texmf-dist/tex/latex/amsmath/amsbsy.sty) (/usr/local/texlive/2025/texmf-dist/tex/latex/amsmath/amsopn.sty)) (/usr/local/texlive/2025/texmf-dist/tex/latex/amsfonts/amssymb.sty (/usr/local/texlive/2025/texmf-dist/tex/latex/amsfonts/amsfonts.sty)) (/usr/local/texlive/2025/texmf-dist/tex/latex/booktabs/booktabs.sty) (/usr/local/texlive/2025/texmf-dist/tex/latex/tools/array.sty) (/usr/local/texlive/2025/texmf-dist/tex/latex/graphics/graphicx.sty (/usr/local/texlive/2025/texmf-dist/tex/latex/graphics/graphics.sty (/usr/local/texlive/2025/texmf-dist/tex/latex/graphics/trig.sty) (/usr/local/texlive/2025/texmf-dist/tex/latex/graphics-cfg/graphics.cfg) (/usr/local/texlive/2025/texmf-dist/tex/latex/graphics-def/pdftex.def))) (/usr/local/texlive/2025/texmf-dist/tex/latex/tools/longtable.sty)
+(/usr/local/texlive/2025/texmf-dist/tex/latex/xcolor/xcolor.sty (/usr/local/texlive/2025/texmf-dist/tex/latex/graphics-cfg/color.cfg) (/usr/local/texlive/2025/texmf-dist/tex/latex/graphics/mathcolor.ltx)) (/usr/local/texlive/2025/texmf-dist/tex/latex/pdflscape/pdflscape.sty (/usr/local/texlive/2025/texmf-dist/tex/latex/pdflscape/pdflscape-nometadata.sty (/usr/local/texlive/2025/texmf-dist/tex/latex/graphics/lscape.sty))) (/usr/local/texlive/2025/texmf-dist/tex/latex/siunitx/siunitx.sty (/usr/local/texlive/2025/texmf-dist/tex/latex/translations/translations.sty (/usr/local/texlive/2025/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty (/usr/local/texlive/2025/texmf-dist/tex/generic/infwarerr/infwarerr.sty) (/usr/local/texlive/2025/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty)))) (/usr/local/texlive/2025/texmf-dist/tex/latex/hyperref/hyperref.sty (/usr/local/texlive/2025/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty) (/usr/local/texlive/2025/texmf-dist/tex/generic/pdfescape/pdfescape.sty) (/usr/local/texlive/2025/texmf-dist/tex/latex/hycolor/hycolor.sty) (/usr/local/texlive/2025/texmf-dist/tex/latex/hyperref/nameref.sty (/usr/local/texlive/2025/texmf-dist/tex/latex/refcount/refcount.sty) (/usr/local/texlive/2025/texmf-dist/tex/generic/gettitlestring/gettitlestring.sty (/usr/local/texlive/2025/texmf-dist/tex/latex/kvoptions/kvoptions.sty))) (/usr/local/texlive/2025/texmf-dist/tex/generic/stringenc/stringenc.sty) (/usr/local/texlive/2025/texmf-dist/tex/latex/hyperref/pd1enc.def) (/usr/local/texlive/2025/texmf-dist/tex/generic/intcalc/intcalc.sty) (/usr/local/texlive/2025/texmf-dist/tex/latex/hyperref/puenc.def) (/usr/local/texlive/2025/texmf-dist/tex/latex/url/url.sty) (/usr/local/texlive/2025/texmf-dist/tex/generic/bitset/bitset.sty (/usr/local/texlive/2025/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty)))
+(/usr/local/texlive/2025/texmf-dist/tex/latex/hyperref/hpdftex.def (/usr/local/texlive/2025/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty (/usr/local/texlive/2025/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty))) (/usr/local/texlive/2025/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def)
+No file Supplementary_Material_Revised_Clean.aux.
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+(/usr/local/texlive/2025/texmf-dist/tex/latex/microtype/mt-cmr.cfg) (/usr/local/texlive/2025/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+) (/usr/local/texlive/2025/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty (/usr/local/texlive/2025/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg)) (/usr/local/texlive/2025/texmf-dist/tex/latex/translations/translations-basic-dictionary-english.trsl) (/usr/local/texlive/2025/texmf-dist/tex/latex/lm/ot1lmr.fd) (/usr/local/texlive/2025/texmf-dist/tex/latex/lm/omllmm.fd) (/usr/local/texlive/2025/texmf-dist/tex/latex/lm/omslmsy.fd) (/usr/local/texlive/2025/texmf-dist/tex/latex/lm/omxlmex.fd) (/usr/local/texlive/2025/texmf-dist/tex/latex/amsfonts/umsa.fd) (/usr/local/texlive/2025/texmf-dist/tex/latex/microtype/mt-msa.cfg) (/usr/local/texlive/2025/texmf-dist/tex/latex/amsfonts/umsb.fd) (/usr/local/texlive/2025/texmf-dist/tex/latex/microtype/mt-msb.cfg)
+
+LaTeX Warning: Reference `supp:step2a' on page 1 undefined on input line 45.
+
+[1{/usr/local/texlive/2025/texmf-var/fonts/map/pdftex/updmap/pdftex.map}{/usr/local/texlive/2025/texmf-dist/fonts/enc/dvips/lm/lm-ec.enc}{/usr/local/texlive/2025/texmf-dist/fonts/enc/dvips/lm/lm-mathit.enc}{/usr/local/texlive/2025/texmf-dist/fonts/enc/dvips/lm/lm-rm.enc}{/usr/local/texlive/2025/texmf-dist/fonts/enc/dvips/lm/lm-mathsy.enc}] [2{/usr/local/texlive/2025/texmf-dist/fonts/enc/dvips/lm/lm-mathex.enc}]
+
+LaTeX Warning: Reference `eq:supp-second-derivative' on page 3 undefined on input line 182.
+
+
+LaTeX Warning: Reference `tab:supp-intersample-remainder' on page 3 undefined on input line 182.
+
+(./tables/intersample_remainder.tex) [3] (/usr/local/texlive/2025/texmf-dist/tex/latex/lm/t1lmtt.fd) [4] [5 <./figures/nominal_pareto.png>] [6 <./figures/model_bank_comparison.png>]
+
+LaTeX Warning: Reference `tab:supp-reserve-coefficients' on page 7 undefined on input line 397.
+
+[7 <./figures/domain_screen.png>] [8 <./figures/envelope_tradeoffs.png>]
+
+LaTeX Warning: Reference `tab:supp-gate-combinations' on page 9 undefined on input line 435.
+
+
+LaTeX Warning: Reference `tab:supp-severity' on page 9 undefined on input line 435.
+
+
+LaTeX Warning: Reference `tab:supp-sensitivity' on page 9 undefined on input line 437.
+
+(./outputs/package1/sobol_projection_metrics.tex) (./outputs/package1/gate_combinations.tex) (./outputs/package1/severity_statistics.tex) (./outputs/package1/top_sensitivity.tex) [9] [10] [11] (./outputs/package1/systematic_discrete_lqr_search.tex)
+
+LaTeX Warning: Reference `tab:step1c-trajectory-cases' on page 12 undefined on input line 460.
+
+(./outputs/package1/constrained_controller_trajectory_cases.tex
+
+Package longtable Warning: Column widths have changed
+(longtable)                in table S19 on input line 70.
+
+./outputs/package1/constrained_controller_trajectory_cases.tex:70: ignored error: Infinite glue shrinkage found in box being split [12]
+./outputs/package1/constrained_controller_trajectory_cases.tex:70: ignored error: Infinite glue shrinkage found in box being split [13]) (./outputs/package1/hydraulic_power_energy.tex [14]
+./outputs/package1/hydraulic_power_energy.tex:70: ignored error: Infinite glue shrinkage found in box being split [15]
+./outputs/package1/hydraulic_power_energy.tex:70: ignored error: Infinite glue shrinkage found in box being split [16]
+./outputs/package1/hydraulic_power_energy.tex:140: ignored error: Infinite glue shrinkage found in box being split [17]
+./outputs/package1/hydraulic_power_energy.tex:140: ignored error: Infinite glue shrinkage found in box being split [18]) [19] (./outputs/package2/la_sensitivity.tex) (./outputs/package2/unsprung_gravity_free_body.tex) (./outputs/package2/la_skeleton_stability.tex
+
+Package longtable Warning: Column widths have changed
+(longtable)                in table S24 on input line 108.
+
+./outputs/package2/la_skeleton_stability.tex:108: ignored error: Infinite glue shrinkage found in box being split [20]
+./outputs/package2/la_skeleton_stability.tex:108: ignored error: Infinite glue shrinkage found in box being split [21]) [22] (./outputs/package2/longitudinal_payload_sensitivity.tex
+
+Package longtable Warning: Column widths have changed
+(longtable)                in table S25 on input line 48.
+
+) [23] (./outputs/package2/lateral_payload_sensitivity.tex
+
+Package longtable Warning: Column widths have changed
+(longtable)                in table S26 on input line 42.
+
+) [24] (./outputs/package2/rear_dynamics_sensitivity.tex
+
+Package longtable Warning: Column widths have changed
+(longtable)                in table S27 on input line 29.
+
+) [25] (./outputs/package2/unsprung_gravity_sign_check.tex
+
+Package longtable Warning: Column widths have changed
+(longtable)                in table S28 on input line 22.
+
+) [26] (./outputs/package2/reference_digitization_sensitivity.tex
+
+Package longtable Warning: Column widths have changed
+(longtable)                in table S29 on input line 24.
+
+) [27] (./outputs/package2/reference_digitization_perturbations.tex
+
+Package longtable Warning: Column widths have changed
+(longtable)                in table S30 on input line 24.
+
+) [28]
+
+LaTeX Warning: Reference `tab:step2b-ay' on page 29 undefined on input line 563.
+
+
+LaTeX Warning: Reference `tab:step2b-narrow-witness' on page 29 undefined on input line 565.
+
+(/usr/local/texlive/2025/texmf-dist/tex/latex/lm/ot1lmss.fd)
+
+LaTeX Warning: Reference `tab:step2b-initial' on page 29 undefined on input line 575.
+
+
+LaTeX Warning: Reference `tab:step2b-taps' on page 29 undefined on input line 579.
+
+[29] (./outputs/package2/steering_ay_coverage.tex
+
+Package longtable Warning: Column widths have changed
+(longtable)                in table S31 on input line 30.
+
+) (./outputs/package2/narrow_amplitude_witnesses.tex
+
+Package longtable Warning: Column widths have changed
+(longtable)                in table S32 on input line 20.
+
+) (./outputs/package2/nonzero_initial_state_bounds.tex
+
+Package longtable Warning: Column widths have changed
+(longtable)                in table S33 on input line 34.
+
+) (./outputs/package2/long_horizon_20s.tex [30]
+
+Package longtable Warning: Column widths have changed
+(longtable)                in table S34 on input line 28.
+
+) (./outputs/package2/fir_tap_distributions.tex
+
+Package longtable Warning: Column widths have changed
+(longtable)                in table S35 on input line 22.
+
+) (./outputs/package2/repeated_maneuver_12s.tex
+
+Package longtable Warning: Column widths have changed
+(longtable)                in table S36 on input line 20.
+
+) [31]
+
+LaTeX Warning: Reference `supp:step2a' on page 32 undefined on input line 592.
+
+
+Package longtable Warning: Table widths have changed. Rerun LaTeX.
+
+[32] (./Supplementary_Material_Revised_Clean.aux)
+
+LaTeX Warning: There were undefined references.
+
+
+LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
+
+
+Package rerunfilecheck Warning: File `Supplementary_Material_Revised_Clean.out' has changed.
+(rerunfilecheck)                Rerun to get outlines right
+(rerunfilecheck)                or use package `bookmark'.
+
+ )</usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmbx10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmbx12.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmbx7.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmex10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmmi10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmmi5.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmmi6.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmmi7.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmmi9.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmr10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmr12.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmr17.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmr5.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmr6.pfb></usr/local/texlive/2025/texmf-dist/fonts/ty
+pe1/public/lm/lmr7.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmr9.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmss8.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmsy10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmsy5.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmsy6.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmsy7.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmsy9.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmtt10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/lm/lmtt8.pfb>
+Output written on Supplementary_Material_Revised_Clean.pdf (32 pages, 842708 bytes).
+Transcript written on Supplementary_Material_Revised_Clean.log.

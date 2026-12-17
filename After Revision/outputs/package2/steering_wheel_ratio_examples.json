@@ -1,0 +1,22 @@
+{
+  "interpretation": "steering-wheel values use direct multiplication by steering ratio",
+  "road_wheel_angle_deg": 2.0,
+  "road_wheel_rate_deg_s": 5.0,
+  "rows": [
+    {
+      "steering_ratio": 18.0,
+      "steering_wheel_angle_deg": 36.0,
+      "steering_wheel_rate_deg_s": 90.0
+    },
+    {
+      "steering_ratio": 20.0,
+      "steering_wheel_angle_deg": 40.0,
+      "steering_wheel_rate_deg_s": 100.0
+    },
+    {
+      "steering_ratio": 22.0,
+      "steering_wheel_angle_deg": 44.0,
+      "steering_wheel_rate_deg_s": 110.0
+    }
+  ]
+}

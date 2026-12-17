@@ -1,0 +1,3 @@
+controller,horizon_s,steering_cycles,max_abs_steering_deg,max_abs_steering_rate_deg_s,front_LTR_peak,rear_LTR_peak,front_peak_current_mA,rear_peak_current_mA,max_non_ltr_utilization,sample_substep_ms,note
+Sampled LQR baseline,12.0,3,2.0,5.000000000000027,0.15193033386494575,0.020491159703231236,2.4526844912292636,3.0232309303041967,0.7225659016130054,5.0,"trajectory replay, not a support-LP family bound"
+Fixed 5% rear-reserve FIR,12.0,3,2.0,5.000000000000027,0.05456834957970051,0.019222910473200232,4.7875254504258,6.110544877753731,0.722604399933855,5.0,"trajectory replay, not a support-LP family bound"
