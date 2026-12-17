@@ -1,0 +1,7 @@
+Highlights
+
+- Matched current caps: 7.44% lower front bound; rear comparison retained.
+- Full 20 mA authority: balanced worst-axle bound is 69.67% lower.
+- Scheduling cuts the maximum bound 68.77% across 170 evaluated plants.
+- A separate 5 ms redesign is stable across all 170 evaluated plants.
+- Stress-audit pass fractions are diagnostics, not reliability estimates.

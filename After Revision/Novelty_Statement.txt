@@ -1,0 +1,11 @@
+Novelty Statement
+
+- The principal comparison is the 7.44% front-bound reduction under matched sampled-LQR channel-wise current caps. The study formulates finite-horizon synthesis and bounding for a ten-state electrohydraulic active anti-roll-bar model, retaining hydraulic pressure and valve-displacement dynamics.
+
+- Exact first-order-hold (FOH) steering/zero-order-hold (ZOH) current lifting maps the declared amplitude- and rate-bounded steering polytope into a finite-dimensional response model. Support-function linear programs cover every knot sequence in that declared polytope, while intersample remainders provide pointwise continuous-time numerical upper-bound estimates for each evaluated linear plant.
+
+- An exchange-based LP tunes the finite-impulse-response (FIR) coefficients. Feasible primal witnesses, residual-corrected LP dual bounds, and the matrix-exponential intersample remainder document the numerical evidence; they do not provide continuous-parameter enclosures, nonlinear guarantees, or experimental validation.
+
+- Axle-specific objectives and a one-sided rear comparison use an attainable sampled-LQR baseline witness. At full 20-mA authority, the balanced worst-axle bound is 69.67% below the baseline; this comparison uses more authority. On the 170-plant bank, the fixed rear-protected design reduces the maximum bound by 62.7%, but its numerical rear margin is not a physical uncertainty guarantee.
+
+- Stress screens distinguish three protocols: plant-only perturbations pass all gates in 183/512 records at +/-5% and 234/1024 at +/-10%; symmetric plant/controller perturbations pass in 118/512 and 139/1024; the archived asymmetric comparison passes in 100/512 and 109/1024. These deterministic samples are diagnostics, not reliability estimates or continuous-parameter bounds. Observer/noise and 12-case nonlinear-surrogate results are trajectory-level screens.
