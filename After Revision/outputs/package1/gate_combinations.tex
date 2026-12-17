@@ -1,0 +1,41 @@
+\begin{table}[htbp]
+\centering\scriptsize
+\caption{Mutually exclusive combinations of sufficient-gate failures. Each record occurs in exactly one row; rear failure is counted only when its test was evaluated.}
+\label{tab:supp-gate-combinations}
+\begin{tabular}{lllr}
+\toprule
+Protocol & Range & Failure combination & Records\\
+\midrule
+Plant Only & $\pm5\%$ & Pass & 183 / 512 \\
+Plant Only & $\pm5\%$ & current\_fail & 92 / 512 \\
+Plant Only & $\pm5\%$ & proposed\_unstable $+$ baseline\_unstable & 87 / 512 \\
+Plant Only & $\pm5\%$ & current\_fail $+$ other\_output\_fail $+$ rear\_fail & 57 / 512 \\
+Plant Only & $\pm5\%$ & current\_fail $+$ rear\_fail & 39 / 512 \\
+Plant Only & $\pm5\%$ & current\_fail $+$ other\_output\_fail & 32 / 512 \\
+Plant Only & $\pm5\%$ & rear\_fail & 22 / 512 \\
+Plant Only & $\pm10\%$ & proposed\_unstable $+$ baseline\_unstable & 317 / 1024 \\
+Plant Only & $\pm10\%$ & Pass & 234 / 1024 \\
+Plant Only & $\pm10\%$ & current\_fail & 121 / 1024 \\
+Plant Only & $\pm10\%$ & current\_fail $+$ other\_output\_fail $+$ rear\_fail & 121 / 1024 \\
+Plant Only & $\pm10\%$ & current\_fail $+$ rear\_fail & 114 / 1024 \\
+Plant Only & $\pm10\%$ & rear\_fail & 82 / 1024 \\
+Plant Only & $\pm10\%$ & current\_fail $+$ other\_output\_fail & 33 / 1024 \\
+Plant Only & $\pm10\%$ & other\_output\_fail $+$ rear\_fail & 2 / 1024 \\
+Symmetric & $\pm5\%$ & Pass & 118 / 512 \\
+Symmetric & $\pm5\%$ & proposed\_unstable $+$ baseline\_unstable & 104 / 512 \\
+Symmetric & $\pm5\%$ & current\_fail & 98 / 512 \\
+Symmetric & $\pm5\%$ & rear\_fail & 57 / 512 \\
+Symmetric & $\pm5\%$ & current\_fail $+$ rear\_fail & 55 / 512 \\
+Symmetric & $\pm5\%$ & current\_fail $+$ other\_output\_fail $+$ rear\_fail & 51 / 512 \\
+Symmetric & $\pm5\%$ & current\_fail $+$ other\_output\_fail & 29 / 512 \\
+Symmetric & $\pm10\%$ & proposed\_unstable $+$ baseline\_unstable & 387 / 1024 \\
+Symmetric & $\pm10\%$ & Pass & 139 / 1024 \\
+Symmetric & $\pm10\%$ & current\_fail $+$ rear\_fail & 134 / 1024 \\
+Symmetric & $\pm10\%$ & current\_fail $+$ other\_output\_fail $+$ rear\_fail & 132 / 1024 \\
+Symmetric & $\pm10\%$ & rear\_fail & 96 / 1024 \\
+Symmetric & $\pm10\%$ & current\_fail & 93 / 1024 \\
+Symmetric & $\pm10\%$ & current\_fail $+$ other\_output\_fail & 42 / 1024 \\
+Symmetric & $\pm10\%$ & other\_output\_fail $+$ rear\_fail & 1 / 1024 \\
+\bottomrule
+\end{tabular}
+\end{table}

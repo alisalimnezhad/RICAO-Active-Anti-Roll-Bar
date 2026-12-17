@@ -1,0 +1,71 @@
+\begingroup\small\setlength{\tabcolsep}{3pt}
+\begin{longtable}{>{\raggedright\arraybackslash}p{3.5cm}>{\raggedright\arraybackslash}p{2.7cm}rrrrr}
+\caption{Per-trajectory closed-loop comparison; trajectory results are not affine support bounds.}\label{tab:step1c-trajectory-cases}\\
+\toprule
+Controller & Trajectory & $R_F$ & $R_R$ & Peak $|i|$ (mA) & Solve (ms) & Fallback  \\
+\midrule
+\endfirsthead
+\toprule
+Controller & Trajectory & $R_F$ & $R_R$ & Peak $|i|$ (mA) & Solve (ms) & Fallback  \\
+\midrule
+\endhead
+\endfoot
+\bottomrule
+\endlastfoot
+Sampled LQR baseline & Front-LTR support witness & 0.15189 & 0.02044 & 3.947 & -- & 0  \\
+Equal-current balanced FIR & Front-LTR support witness & 0.13867 & 0.02852 & 3.800 & -- & 0  \\
+Equal-current rear-protected FIR & Front-LTR support witness & 0.14065 & 0.02045 & 3.697 & -- & 0  \\
+20 mA balanced FIR & Front-LTR support witness & 0.04587 & 0.04571 & 17.737 & -- & 0  \\
+20 mA rear-protected FIR & Front-LTR support witness & 0.05454 & 0.01919 & 16.412 & -- & 0  \\
+Systematically tuned discrete LQR (20 mA selection) & Front-LTR support witness & 0.11277 & 0.06414 & 2.877 & -- & 0  \\
+Systematically tuned discrete LQR (matched-cap selection) & Front-LTR support witness & 0.11277 & 0.06414 & 2.877 & -- & 0  \\
+Clipped discrete LQR (20 mA) & Front-LTR support witness & 0.28511 & 0.11478 & 5.768 & -- & 0  \\
+Clipped discrete LQR (matched caps) & Front-LTR support witness & 0.28513 & 0.11474 & 4.151 & -- & 0  \\
+Constrained linear MPC & Front-LTR support witness & 0.00462 & 0.00256 & 3.714 & 3.1499 & 0  \\
+5 ms delay-aware feedback-only & Front-LTR support witness & 0.16611 & 0.03667 & 3.676 & -- & 0  \\
+Sampled LQR baseline & Rear-LTR support witness & 0.15189 & 0.02044 & 4.705 & -- & 0  \\
+Equal-current balanced FIR & Rear-LTR support witness & 0.13867 & 0.02852 & 4.694 & -- & 0  \\
+Equal-current rear-protected FIR & Rear-LTR support witness & 0.14065 & 0.02045 & 4.619 & -- & 0  \\
+20 mA balanced FIR & Rear-LTR support witness & 0.04581 & 0.04571 & 14.943 & -- & 0  \\
+20 mA rear-protected FIR & Rear-LTR support witness & 0.05445 & 0.01936 & 14.101 & -- & 0  \\
+Systematically tuned discrete LQR (20 mA selection) & Rear-LTR support witness & 0.11277 & 0.06414 & 3.140 & -- & 0  \\
+Systematically tuned discrete LQR (matched-cap selection) & Rear-LTR support witness & 0.11277 & 0.06414 & 3.140 & -- & 0  \\
+Clipped discrete LQR (20 mA) & Rear-LTR support witness & 0.28511 & 0.11478 & 5.598 & -- & 0  \\
+Clipped discrete LQR (matched caps) & Rear-LTR support witness & 0.28513 & 0.11474 & 4.151 & -- & 0  \\
+Constrained linear MPC & Rear-LTR support witness & 0.01212 & 0.00243 & 3.512 & 3.1980 & 0  \\
+5 ms delay-aware feedback-only & Rear-LTR support witness & 0.15995 & 0.03492 & 4.957 & -- & 0  \\
+Sampled LQR baseline & Peak-current support witness & 0.15189 & 0.02044 & 4.431 & -- & 0  \\
+Equal-current balanced FIR & Peak-current support witness & 0.13867 & 0.02852 & 4.550 & -- & 0  \\
+Equal-current rear-protected FIR & Peak-current support witness & 0.14065 & 0.02045 & 4.495 & -- & 0  \\
+20 mA balanced FIR & Peak-current support witness & 0.04586 & 0.04571 & 19.902 & -- & 0  \\
+20 mA rear-protected FIR & Peak-current support witness & 0.05445 & 0.01919 & 19.381 & -- & 0  \\
+Systematically tuned discrete LQR (20 mA selection) & Peak-current support witness & 0.11277 & 0.06414 & 2.798 & -- & 0  \\
+Systematically tuned discrete LQR (matched-cap selection) & Peak-current support witness & 0.11277 & 0.06414 & 2.798 & -- & 0  \\
+Clipped discrete LQR (20 mA) & Peak-current support witness & 0.28511 & 0.11478 & 5.468 & -- & 0  \\
+Clipped discrete LQR (matched caps) & Peak-current support witness & 0.28513 & 0.11474 & 4.151 & -- & 0  \\
+Constrained linear MPC & Peak-current support witness & 0.00718 & 0.00341 & 3.425 & 3.1155 & 0  \\
+5 ms delay-aware feedback-only & Peak-current support witness & 0.16293 & 0.03892 & 4.052 & -- & 0  \\
+Sampled LQR baseline & Published reference (first 4 s; out of family) & 0.31285 & 0.04203 & 5.358 & -- & 0  \\
+Equal-current balanced FIR & Published reference (first 4 s; out of family) & 0.28201 & 0.05843 & 5.329 & -- & 0  \\
+Equal-current rear-protected FIR & Published reference (first 4 s; out of family) & 0.28634 & 0.04078 & 5.457 & -- & 0  \\
+20 mA balanced FIR & Published reference (first 4 s; out of family) & 0.07566 & 0.08296 & 6.610 & -- & 0  \\
+20 mA rear-protected FIR & Published reference (first 4 s; out of family) & 0.09007 & 0.03195 & 7.032 & -- & 0  \\
+Systematically tuned discrete LQR (20 mA selection) & Published reference (first 4 s; out of family) & 0.20035 & 0.12268 & 5.474 & -- & 0  \\
+Systematically tuned discrete LQR (matched-cap selection) & Published reference (first 4 s; out of family) & 0.20035 & 0.12268 & 5.474 & -- & 0  \\
+Clipped discrete LQR (20 mA) & Published reference (first 4 s; out of family) & 0.57016 & 0.19241 & 7.144 & -- & 0  \\
+Clipped discrete LQR (matched caps) & Published reference (first 4 s; out of family) & 0.54008 & 0.10097 & 4.151 & -- & 0  \\
+Constrained linear MPC & Published reference (first 4 s; out of family) & 0.34344 & 0.42326 & 20.000 & 3.2757 & 24  \\
+5 ms delay-aware feedback-only & Published reference (first 4 s; out of family) & 0.31399 & 0.06538 & 5.222 & -- & 0  \\
+Sampled LQR baseline & Admissible high-rate triangle & 0.14920 & 0.02019 & 3.874 & -- & 0  \\
+Equal-current balanced FIR & Admissible high-rate triangle & 0.13660 & 0.02794 & 3.698 & -- & 0  \\
+Equal-current rear-protected FIR & Admissible high-rate triangle & 0.13851 & 0.02020 & 3.613 & -- & 0  \\
+20 mA balanced FIR & Admissible high-rate triangle & 0.04572 & 0.04521 & 9.574 & -- & 0  \\
+20 mA rear-protected FIR & Admissible high-rate triangle & 0.05436 & 0.01913 & 8.360 & -- & 0  \\
+Systematically tuned discrete LQR (20 mA selection) & Admissible high-rate triangle & 0.11997 & 0.05593 & 2.803 & -- & 0  \\
+Systematically tuned discrete LQR (matched-cap selection) & Admissible high-rate triangle & 0.11997 & 0.05593 & 2.803 & -- & 0  \\
+Clipped discrete LQR (20 mA) & Admissible high-rate triangle & 0.27580 & 0.11558 & 4.631 & -- & 0  \\
+Clipped discrete LQR (matched caps) & Admissible high-rate triangle & 0.27580 & 0.11550 & 4.151 & -- & 0  \\
+Constrained linear MPC & Admissible high-rate triangle & 0.00876 & 0.00350 & 3.693 & 3.2309 & 0  \\
+5 ms delay-aware feedback-only & Admissible high-rate triangle & 0.15528 & 0.03495 & 5.223 & -- & 0  \\
+\end{longtable}
+\endgroup

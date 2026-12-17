@@ -1,0 +1,31 @@
+protocol,bank,failure_combination,count,sample_count
+plant_only,pm5,pass,183,512
+plant_only,pm5,current_fail,92,512
+plant_only,pm5,proposed_unstable + baseline_unstable,87,512
+plant_only,pm5,current_fail + other_output_fail + rear_fail,57,512
+plant_only,pm5,current_fail + rear_fail,39,512
+plant_only,pm5,current_fail + other_output_fail,32,512
+plant_only,pm5,rear_fail,22,512
+plant_only,pm10,proposed_unstable + baseline_unstable,317,1024
+plant_only,pm10,pass,234,1024
+plant_only,pm10,current_fail,121,1024
+plant_only,pm10,current_fail + other_output_fail + rear_fail,121,1024
+plant_only,pm10,current_fail + rear_fail,114,1024
+plant_only,pm10,rear_fail,82,1024
+plant_only,pm10,current_fail + other_output_fail,33,1024
+plant_only,pm10,other_output_fail + rear_fail,2,1024
+symmetric,pm5,pass,118,512
+symmetric,pm5,proposed_unstable + baseline_unstable,104,512
+symmetric,pm5,current_fail,98,512
+symmetric,pm5,rear_fail,57,512
+symmetric,pm5,current_fail + rear_fail,55,512
+symmetric,pm5,current_fail + other_output_fail + rear_fail,51,512
+symmetric,pm5,current_fail + other_output_fail,29,512
+symmetric,pm10,proposed_unstable + baseline_unstable,387,1024
+symmetric,pm10,pass,139,1024
+symmetric,pm10,current_fail + rear_fail,134,1024
+symmetric,pm10,current_fail + other_output_fail + rear_fail,132,1024
+symmetric,pm10,rear_fail,96,1024
+symmetric,pm10,current_fail,93,1024
+symmetric,pm10,current_fail + other_output_fail,42,1024
+symmetric,pm10,other_output_fail + rear_fail,1,1024

@@ -1,0 +1,12 @@
+\begin{tabular}{p{7cm}rrrl}
+\toprule
+Benchmark / selection & $U_F$ & $U_R$ & Worst axle & One-sided rear test  \\
+\midrule
+Sampled LQR baseline & 0.151990 & 0.020535 & 0.151990 & baseline  \\
+Archived 48-point discrete LQR & -- & -- & 0.158000 & gain unavailable  \\
+Systematic Matched-cap selection, balanced discrete LQR & 0.121319 & 0.073146 & 0.121319 & fail  \\
+Systematic Matched-cap selection, rear-protected discrete LQR & 0.269098 & 0.017432 & 0.269098 & pass  \\
+Systematic 20 mA-authority selection, balanced discrete LQR & 0.121319 & 0.073146 & 0.121319 & fail  \\
+Systematic 20 mA-authority selection, rear-protected discrete LQR & 0.269098 & 0.017432 & 0.269098 & pass  \\
+\bottomrule
+\end{tabular}

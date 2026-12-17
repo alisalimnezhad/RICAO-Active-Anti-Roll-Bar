@@ -1,0 +1,122 @@
+[
+  {
+    "bank": "pm5",
+    "median": 0.891116872780928,
+    "metric": "proposed_spectral_radius",
+    "n": 425,
+    "p95": 0.974978019668055,
+    "protocol": "plant_only",
+    "radius": 0.05,
+    "worst_case": 0.9987842422126378
+  },
+  {
+    "bank": "pm5",
+    "median": 1.0079745115006669,
+    "metric": "max_non_ltr_utilization",
+    "n": 425,
+    "p95": 3.1055591656402943,
+    "protocol": "plant_only",
+    "radius": 0.05,
+    "worst_case": 12.467914728425168
+  },
+  {
+    "bank": "pm5",
+    "median": 4.284836688633176,
+    "metric": "rear_margin_percent",
+    "n": 425,
+    "p95": 10.889082818207289,
+    "protocol": "plant_only",
+    "radius": 0.05,
+    "worst_case": -293.48358684725054
+  },
+  {
+    "bank": "pm10",
+    "median": 0.8956957766144689,
+    "metric": "proposed_spectral_radius",
+    "n": 707,
+    "p95": 0.9719474622417974,
+    "protocol": "plant_only",
+    "radius": 0.1,
+    "worst_case": 0.9992874326094775
+  },
+  {
+    "bank": "pm10",
+    "median": 1.0257823521721834,
+    "metric": "max_non_ltr_utilization",
+    "n": 707,
+    "p95": 2.6717030270920468,
+    "protocol": "plant_only",
+    "radius": 0.1,
+    "worst_case": 13.772203830153439
+  },
+  {
+    "bank": "pm10",
+    "median": 1.627419842609445,
+    "metric": "rear_margin_percent",
+    "n": 707,
+    "p95": 13.169145053611508,
+    "protocol": "plant_only",
+    "radius": 0.1,
+    "worst_case": -239.86615438240432
+  },
+  {
+    "bank": "pm5",
+    "median": 0.8908809816673569,
+    "metric": "proposed_spectral_radius",
+    "n": 408,
+    "p95": 0.9693015827108091,
+    "protocol": "symmetric",
+    "radius": 0.05,
+    "worst_case": 0.9989941210414532
+  },
+  {
+    "bank": "pm5",
+    "median": 1.0201478651060278,
+    "metric": "max_non_ltr_utilization",
+    "n": 408,
+    "p95": 3.626952465901789,
+    "protocol": "symmetric",
+    "radius": 0.05,
+    "worst_case": 19.2760219533189
+  },
+  {
+    "bank": "pm5",
+    "median": 3.4946374553927537,
+    "metric": "rear_margin_percent",
+    "n": 408,
+    "p95": 17.186670170764206,
+    "protocol": "symmetric",
+    "radius": 0.05,
+    "worst_case": -258.7603349679907
+  },
+  {
+    "bank": "pm10",
+    "median": 0.896835101920279,
+    "metric": "proposed_spectral_radius",
+    "n": 637,
+    "p95": 0.9669619044250828,
+    "protocol": "symmetric",
+    "radius": 0.1,
+    "worst_case": 0.9973798825184677
+  },
+  {
+    "bank": "pm10",
+    "median": 1.0656412890503673,
+    "metric": "max_non_ltr_utilization",
+    "n": 637,
+    "p95": 3.210575300391392,
+    "protocol": "symmetric",
+    "radius": 0.1,
+    "worst_case": 22.65700964244923
+  },
+  {
+    "bank": "pm10",
+    "median": -4.3509909983277115,
+    "metric": "rear_margin_percent",
+    "n": 637,
+    "p95": 24.115894317033742,
+    "protocol": "symmetric",
+    "radius": 0.1,
+    "worst_case": -681.5298892428301
+  }
+]

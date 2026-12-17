@@ -1,0 +1,17 @@
+\begin{tabularx}{\textwidth}{Xrrrrrr}
+\toprule
+Controller & $\max R_F$ & $\max R_R$ & Peak current (mA) & MPC median (ms) & Clip updates & MPC fallback  \\
+\midrule
+Sampled LQR baseline & 0.15189 & 0.02044 & 4.705 & -- & 0 & 0  \\
+Equal-current balanced FIR & 0.13867 & 0.02852 & 4.694 & -- & 0 & 0  \\
+Equal-current rear-protected FIR & 0.14065 & 0.02045 & 4.619 & -- & 0 & 0  \\
+20 mA balanced FIR & 0.04587 & 0.04571 & 19.902 & -- & 0 & 0  \\
+20 mA rear-protected FIR & 0.05454 & 0.01936 & 19.381 & -- & 0 & 0  \\
+Systematically tuned discrete LQR (20 mA selection) & 0.11997 & 0.06414 & 3.140 & -- & 0 & 0  \\
+Systematically tuned discrete LQR (matched-cap selection) & 0.11997 & 0.06414 & 3.140 & -- & 0 & 0  \\
+Clipped discrete LQR (20 mA) & 0.28511 & 0.11558 & 5.768 & -- & 0 & 0  \\
+Clipped discrete LQR (matched caps) & 0.28513 & 0.11550 & 4.151 & -- & 43 & 0  \\
+Constrained linear MPC & 0.01212 & 0.00350 & 3.714 & 3.1888 & 0 & 24  \\
+5 ms delay-aware feedback-only & 0.16611 & 0.03892 & 5.223 & -- & 0 & 0  \\
+\bottomrule
+\end{tabularx}

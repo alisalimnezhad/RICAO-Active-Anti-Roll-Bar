@@ -1,0 +1,41 @@
+{
+  "results": [
+    {
+      "controller": "Sampled LQR baseline",
+      "peak_front_LTR": 0.15189046183650107,
+      "peak_rear_LTR": 0.020438105426245502,
+      "peak_total_load_power_W": 332.3889441249365,
+      "total_load_energy_J": 208.72621867351313
+    },
+    {
+      "controller": "Equal-current rear-protected FIR",
+      "peak_front_LTR": 0.14064769067667895,
+      "peak_rear_LTR": 0.02045399287433823,
+      "peak_total_load_power_W": 273.97668522760205,
+      "total_load_energy_J": 229.35521604560307
+    },
+    {
+      "controller": "20 mA balanced FIR",
+      "peak_front_LTR": 0.045873283854008934,
+      "peak_rear_LTR": 0.045713865203767516,
+      "peak_total_load_power_W": 1830.8909359917584,
+      "total_load_energy_J": 614.3753727452904
+    },
+    {
+      "controller": "20 mA rear-protected FIR",
+      "peak_front_LTR": 0.05454221796943283,
+      "peak_rear_LTR": 0.019185713938043813,
+      "peak_total_load_power_W": 1812.5724670421132,
+      "total_load_energy_J": 526.3064391285383
+    },
+    {
+      "controller": "Constrained linear MPC",
+      "peak_front_LTR": 0.004619586110863945,
+      "peak_rear_LTR": 0.002564777391978678,
+      "peak_total_load_power_W": 299.3017576699997,
+      "total_load_energy_J": 332.42782451704375
+    }
+  ],
+  "scope": "Same front-LTR support witness replayed through each controller; trajectory simulation, not a support bound for each closed-loop policy.",
+  "trajectory": "critical_front_ltr_witness"
+}

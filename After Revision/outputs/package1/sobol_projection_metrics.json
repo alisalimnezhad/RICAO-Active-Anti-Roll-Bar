@@ -1,0 +1,26 @@
+{
+  "pm10": {
+    "centered_unit_matrix_rank": 50,
+    "dimension": 50,
+    "max_absolute_pairwise_rank_correlation": 0.09375008940705243,
+    "one_dimensional_16_bin_max_occupancy": 64,
+    "one_dimensional_16_bin_min_occupancy": 64,
+    "pair_count": 1225,
+    "sample_count": 1024,
+    "seed": 2026092710,
+    "two_dimensional_4x4_max_cell_occupancy": 64,
+    "two_dimensional_4x4_min_cell_occupancy": 64
+  },
+  "pm5": {
+    "centered_unit_matrix_rank": 50,
+    "dimension": 50,
+    "max_absolute_pairwise_rank_correlation": 0.1875007152584658,
+    "one_dimensional_16_bin_max_occupancy": 32,
+    "one_dimensional_16_bin_min_occupancy": 32,
+    "pair_count": 1225,
+    "sample_count": 512,
+    "seed": 2026092705,
+    "two_dimensional_4x4_max_cell_occupancy": 64,
+    "two_dimensional_4x4_min_cell_occupancy": 0
+  }
+}

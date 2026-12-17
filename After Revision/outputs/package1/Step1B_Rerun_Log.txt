@@ -1,0 +1,127 @@
+plant_only pm5: 512/512 saved; 0 to run
+plant_only pm10: 1024/1024 saved; 0 to run
+symmetric pm5: 512/512 saved; 0 to run
+symmetric pm10: 1024/1024 saved; 0 to run
+{
+  "status": "PASS",
+  "summaries": {
+    "plant_only_pm5": {
+      "sample_count": 512,
+      "finite_count": 512,
+      "model_assembly_failure_count": 0,
+      "support_solver_failure_count": 0,
+      "proposed_stable_count": 425,
+      "baseline_stable_count": 425,
+      "support_success_count": 425,
+      "current_fail_count": 220,
+      "other_output_fail_count": 89,
+      "non_ltr_feasible_count": 205,
+      "rear_evaluated_count": 425,
+      "rear_pass_count": 307,
+      "full_pass_count": 183,
+      "max_proposed_spectral_radius": 1.2878147274679206,
+      "worst_stable_ltr": 0.08635438941811341,
+      "max_non_ltr_utilization": 12.467914728425168,
+      "minimum_rear_margin": -2.9348358684725055,
+      "minimum_rear_margin_percent": -293.48358684725054,
+      "failure_combinations": {
+        "current_fail": 92,
+        "current_fail + other_output_fail": 32,
+        "current_fail + other_output_fail + rear_fail": 57,
+        "current_fail + rear_fail": 39,
+        "pass": 183,
+        "proposed_unstable + baseline_unstable": 87,
+        "rear_fail": 22
+      }
+    },
+    "plant_only_pm10": {
+      "sample_count": 1024,
+      "finite_count": 1024,
+      "model_assembly_failure_count": 0,
+      "support_solver_failure_count": 0,
+      "proposed_stable_count": 707,
+      "baseline_stable_count": 707,
+      "support_success_count": 707,
+      "current_fail_count": 389,
+      "other_output_fail_count": 156,
+      "non_ltr_feasible_count": 316,
+      "rear_evaluated_count": 707,
+      "rear_pass_count": 388,
+      "full_pass_count": 234,
+      "max_proposed_spectral_radius": 1.7387188876523803,
+      "worst_stable_ltr": 0.0944705336339213,
+      "max_non_ltr_utilization": 13.772203830153439,
+      "minimum_rear_margin": -2.3986615438240433,
+      "minimum_rear_margin_percent": -239.86615438240432,
+      "failure_combinations": {
+        "current_fail": 121,
+        "current_fail + other_output_fail": 33,
+        "current_fail + other_output_fail + rear_fail": 121,
+        "current_fail + rear_fail": 114,
+        "other_output_fail + rear_fail": 2,
+        "pass": 234,
+        "proposed_unstable + baseline_unstable": 317,
+        "rear_fail": 82
+      }
+    },
+    "symmetric_pm5": {
+      "sample_count": 512,
+      "finite_count": 512,
+      "model_assembly_failure_count": 0,
+      "support_solver_failure_count": 0,
+      "proposed_stable_count": 408,
+      "baseline_stable_count": 408,
+      "support_success_count": 408,
+      "current_fail_count": 233,
+      "other_output_fail_count": 80,
+      "non_ltr_feasible_count": 175,
+      "rear_evaluated_count": 408,
+      "rear_pass_count": 245,
+      "full_pass_count": 118,
+      "max_proposed_spectral_radius": 1.3091919514923487,
+      "worst_stable_ltr": 0.1105886643565225,
+      "max_non_ltr_utilization": 19.2760219533189,
+      "minimum_rear_margin": -2.587603349679907,
+      "minimum_rear_margin_percent": -258.7603349679907,
+      "failure_combinations": {
+        "current_fail": 98,
+        "current_fail + other_output_fail": 29,
+        "current_fail + other_output_fail + rear_fail": 51,
+        "current_fail + rear_fail": 55,
+        "pass": 118,
+        "proposed_unstable + baseline_unstable": 104,
+        "rear_fail": 57
+      }
+    },
+    "symmetric_pm10": {
+      "sample_count": 1024,
+      "finite_count": 1024,
+      "model_assembly_failure_count": 0,
+      "support_solver_failure_count": 0,
+      "proposed_stable_count": 637,
+      "baseline_stable_count": 637,
+      "support_success_count": 637,
+      "current_fail_count": 401,
+      "other_output_fail_count": 175,
+      "non_ltr_feasible_count": 235,
+      "rear_evaluated_count": 637,
+      "rear_pass_count": 274,
+      "full_pass_count": 139,
+      "max_proposed_spectral_radius": 1.9134812692213738,
+      "worst_stable_ltr": 0.16008272197373047,
+      "max_non_ltr_utilization": 22.65700964244923,
+      "minimum_rear_margin": -6.815298892428301,
+      "minimum_rear_margin_percent": -681.5298892428301,
+      "failure_combinations": {
+        "current_fail": 93,
+        "current_fail + other_output_fail": 42,
+        "current_fail + other_output_fail + rear_fail": 132,
+        "current_fail + rear_fail": 134,
+        "other_output_fail + rear_fail": 1,
+        "pass": 139,
+        "proposed_unstable + baseline_unstable": 387,
+        "rear_fail": 96
+      }
+    }
+  }
+}

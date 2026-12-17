@@ -1,0 +1,212 @@
+[
+  {
+    "bank": "pm5",
+    "count": 183,
+    "failure_combination": "pass",
+    "protocol": "plant_only",
+    "sample_count": 512
+  },
+  {
+    "bank": "pm5",
+    "count": 92,
+    "failure_combination": "current_fail",
+    "protocol": "plant_only",
+    "sample_count": 512
+  },
+  {
+    "bank": "pm5",
+    "count": 87,
+    "failure_combination": "proposed_unstable + baseline_unstable",
+    "protocol": "plant_only",
+    "sample_count": 512
+  },
+  {
+    "bank": "pm5",
+    "count": 57,
+    "failure_combination": "current_fail + other_output_fail + rear_fail",
+    "protocol": "plant_only",
+    "sample_count": 512
+  },
+  {
+    "bank": "pm5",
+    "count": 39,
+    "failure_combination": "current_fail + rear_fail",
+    "protocol": "plant_only",
+    "sample_count": 512
+  },
+  {
+    "bank": "pm5",
+    "count": 32,
+    "failure_combination": "current_fail + other_output_fail",
+    "protocol": "plant_only",
+    "sample_count": 512
+  },
+  {
+    "bank": "pm5",
+    "count": 22,
+    "failure_combination": "rear_fail",
+    "protocol": "plant_only",
+    "sample_count": 512
+  },
+  {
+    "bank": "pm10",
+    "count": 317,
+    "failure_combination": "proposed_unstable + baseline_unstable",
+    "protocol": "plant_only",
+    "sample_count": 1024
+  },
+  {
+    "bank": "pm10",
+    "count": 234,
+    "failure_combination": "pass",
+    "protocol": "plant_only",
+    "sample_count": 1024
+  },
+  {
+    "bank": "pm10",
+    "count": 121,
+    "failure_combination": "current_fail",
+    "protocol": "plant_only",
+    "sample_count": 1024
+  },
+  {
+    "bank": "pm10",
+    "count": 121,
+    "failure_combination": "current_fail + other_output_fail + rear_fail",
+    "protocol": "plant_only",
+    "sample_count": 1024
+  },
+  {
+    "bank": "pm10",
+    "count": 114,
+    "failure_combination": "current_fail + rear_fail",
+    "protocol": "plant_only",
+    "sample_count": 1024
+  },
+  {
+    "bank": "pm10",
+    "count": 82,
+    "failure_combination": "rear_fail",
+    "protocol": "plant_only",
+    "sample_count": 1024
+  },
+  {
+    "bank": "pm10",
+    "count": 33,
+    "failure_combination": "current_fail + other_output_fail",
+    "protocol": "plant_only",
+    "sample_count": 1024
+  },
+  {
+    "bank": "pm10",
+    "count": 2,
+    "failure_combination": "other_output_fail + rear_fail",
+    "protocol": "plant_only",
+    "sample_count": 1024
+  },
+  {
+    "bank": "pm5",
+    "count": 118,
+    "failure_combination": "pass",
+    "protocol": "symmetric",
+    "sample_count": 512
+  },
+  {
+    "bank": "pm5",
+    "count": 104,
+    "failure_combination": "proposed_unstable + baseline_unstable",
+    "protocol": "symmetric",
+    "sample_count": 512
+  },
+  {
+    "bank": "pm5",
+    "count": 98,
+    "failure_combination": "current_fail",
+    "protocol": "symmetric",
+    "sample_count": 512
+  },
+  {
+    "bank": "pm5",
+    "count": 57,
+    "failure_combination": "rear_fail",
+    "protocol": "symmetric",
+    "sample_count": 512
+  },
+  {
+    "bank": "pm5",
+    "count": 55,
+    "failure_combination": "current_fail + rear_fail",
+    "protocol": "symmetric",
+    "sample_count": 512
+  },
+  {
+    "bank": "pm5",
+    "count": 51,
+    "failure_combination": "current_fail + other_output_fail + rear_fail",
+    "protocol": "symmetric",
+    "sample_count": 512
+  },
+  {
+    "bank": "pm5",
+    "count": 29,
+    "failure_combination": "current_fail + other_output_fail",
+    "protocol": "symmetric",
+    "sample_count": 512
+  },
+  {
+    "bank": "pm10",
+    "count": 387,
+    "failure_combination": "proposed_unstable + baseline_unstable",
+    "protocol": "symmetric",
+    "sample_count": 1024
+  },
+  {
+    "bank": "pm10",
+    "count": 139,
+    "failure_combination": "pass",
+    "protocol": "symmetric",
+    "sample_count": 1024
+  },
+  {
+    "bank": "pm10",
+    "count": 134,
+    "failure_combination": "current_fail + rear_fail",
+    "protocol": "symmetric",
+    "sample_count": 1024
+  },
+  {
+    "bank": "pm10",
+    "count": 132,
+    "failure_combination": "current_fail + other_output_fail + rear_fail",
+    "protocol": "symmetric",
+    "sample_count": 1024
+  },
+  {
+    "bank": "pm10",
+    "count": 96,
+    "failure_combination": "rear_fail",
+    "protocol": "symmetric",
+    "sample_count": 1024
+  },
+  {
+    "bank": "pm10",
+    "count": 93,
+    "failure_combination": "current_fail",
+    "protocol": "symmetric",
+    "sample_count": 1024
+  },
+  {
+    "bank": "pm10",
+    "count": 42,
+    "failure_combination": "current_fail + other_output_fail",
+    "protocol": "symmetric",
+    "sample_count": 1024
+  },
+  {
+    "bank": "pm10",
+    "count": 1,
+    "failure_combination": "other_output_fail + rear_fail",
+    "protocol": "symmetric",
+    "sample_count": 1024
+  }
+]

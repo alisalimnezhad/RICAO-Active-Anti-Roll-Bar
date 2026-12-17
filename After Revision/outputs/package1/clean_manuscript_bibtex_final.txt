@@ -1,0 +1,46 @@
+This is BibTeX, Version 0.99d (TeX Live 2025)
+Capacity: max_strings=200000, hash_size=200000, hash_prime=170003
+The top-level auxiliary file: Worst-Case Transient Bounds for Constrained Electrohydraulic Anti-Roll Control of Heavy Vehicles via FIR-Augmented LQR and Exact Mixed-Hold Lifting_Revised_Clean.aux
+The style file: unsrtnat.bst
+Database file #1: references.bib
+You've used 41 entries,
+            2481 wiz_defined-function locations,
+            829 strings with 14063 characters,
+and the built_in function-call counts, 17733 in all, are:
+= -- 1544
+> -- 963
+< -- 13
++ -- 367
+- -- 282
+* -- 1562
+:= -- 2887
+add.period$ -- 166
+call.type$ -- 41
+change.case$ -- 80
+chr.to.int$ -- 38
+cite$ -- 41
+duplicate$ -- 790
+empty$ -- 1541
+format.name$ -- 340
+if$ -- 3699
+int.to.chr$ -- 4
+int.to.str$ -- 42
+missing$ -- 43
+newline$ -- 256
+num.names$ -- 123
+pop$ -- 259
+preamble$ -- 1
+purify$ -- 41
+quote$ -- 0
+skip$ -- 434
+stack$ -- 0
+substring$ -- 1024
+swap$ -- 98
+text.length$ -- 1
+text.prefix$ -- 0
+top$ -- 0
+type$ -- 281
+warning$ -- 0
+while$ -- 147
+width$ -- 0
+write$ -- 625
