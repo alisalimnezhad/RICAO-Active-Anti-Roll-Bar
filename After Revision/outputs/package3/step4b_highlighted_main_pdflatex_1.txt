@@ -1,0 +1,623 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (TeX Live 2025) (preloaded format=pdflatex)
+ restricted \write18 enabled.
+entering extended mode
+(./Worst-Case Transient Bounds for Constrained Electrohydraulic Anti-Roll Control of Heavy Vehicles via FIR-Augmented LQR and Exact Mixed-Hold Lifting_Revised_Highlighted.tex
+LaTeX2e <2025-11-01>
+L3 programming layer <2025-11-06>
+(/usr/local/texlive/2025/texmf-dist/tex/latex/elsarticle/elsarticle.cls
+Document Class: elsarticle 2025/01/11, 3.4c: Elsevier Ltd
+(/usr/local/texlive/2025/texmf-dist/tex/latex/base/fontenc.sty) (/usr/local/texlive/2025/texmf-dist/tex/latex/l3kernel/expl3.sty (/usr/local/texlive/2025/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def)) (/usr/local/texlive/2025/texmf-dist/tex/latex/l3packages/xparse/xparse.sty) (/usr/local/texlive/2025/texmf-dist/tex/latex/etoolbox/etoolbox.sty) (/usr/local/texlive/2025/texmf-dist/tex/latex/base/article.cls
+Document Class: article 2025/01/22 v1.4n Standard LaTeX document class
+(/usr/local/texlive/2025/texmf-dist/tex/latex/base/fleqn.clo) (/usr/local/texlive/2025/texmf-dist/tex/latex/base/size10.clo)) (/usr/local/texlive/2025/texmf-dist/tex/latex/graphics/graphicx.sty (/usr/local/texlive/2025/texmf-dist/tex/latex/graphics/keyval.sty) (/usr/local/texlive/2025/texmf-dist/tex/latex/graphics/graphics.sty (/usr/local/texlive/2025/texmf-dist/tex/latex/graphics/trig.sty) (/usr/local/texlive/2025/texmf-dist/tex/latex/graphics-cfg/graphics.cfg) (/usr/local/texlive/2025/texmf-dist/tex/latex/graphics-def/pdftex.def))) (/usr/local/texlive/2025/texmf-dist/tex/latex/natbib/natbib.sty) (/usr/local/texlive/2025/texmf-dist/tex/latex/geometry/geometry.sty (/usr/local/texlive/2025/texmf-dist/tex/generic/iftex/ifvtex.sty (/usr/local/texlive/2025/texmf-dist/tex/generic/iftex/iftex.sty))) (/usr/local/texlive/2025/texmf-dist/tex/latex/base/fleqn.clo)) (/usr/local/texlive/2025/texmf-dist/tex/latex/txfonts/txfonts.sty) (/usr/local/texlive/2025/texmf-dist/tex/latex/amsmath/amsmath.sty
+For additional information on amsmath, use the `?' option.
+(/usr/local/texlive/2025/texmf-dist/tex/latex/amsmath/amstext.sty (/usr/local/texlive/2025/texmf-dist/tex/latex/amsmath/amsgen.sty)) (/usr/local/texlive/2025/texmf-dist/tex/latex/amsmath/amsbsy.sty) (/usr/local/texlive/2025/texmf-dist/tex/latex/amsmath/amsopn.sty)) (/usr/local/texlive/2025/texmf-dist/tex/latex/amsfonts/amssymb.sty (/usr/local/texlive/2025/texmf-dist/tex/latex/amsfonts/amsfonts.sty)) (/usr/local/texlive/2025/texmf-dist/tex/latex/amscls/amsthm.sty) (/usr/local/texlive/2025/texmf-dist/tex/latex/booktabs/booktabs.sty) (/usr/local/texlive/2025/texmf-dist/tex/latex/tools/array.sty) (/usr/local/texlive/2025/texmf-dist/tex/latex/tools/tabularx.sty) (/usr/local/texlive/2025/texmf-dist/tex/latex/xcolor/xcolor.sty (/usr/local/texlive/2025/texmf-dist/tex/latex/graphics-cfg/color.cfg) (/usr/local/texlive/2025/texmf-dist/tex/latex/graphics/mathcolor.ltx)) (/usr/local/texlive/2025/texmf-dist/tex/latex/siunitx/siunitx.sty
+(/usr/local/texlive/2025/texmf-dist/tex/latex/translations/translations.sty (/usr/local/texlive/2025/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty (/usr/local/texlive/2025/texmf-dist/tex/generic/infwarerr/infwarerr.sty) (/usr/local/texlive/2025/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty)))) (/usr/local/texlive/2025/texmf-dist/tex/latex/microtype/microtype.sty (/usr/local/texlive/2025/texmf-dist/tex/latex/microtype/microtype-pdftex.def) (/usr/local/texlive/2025/texmf-dist/tex/latex/microtype/microtype.cfg)) (/usr/local/texlive/2025/texmf-dist/tex/latex/float/float.sty) (/usr/local/texlive/2025/texmf-dist/tex/latex/pgfplots/pgfplots.sty (/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/pgfplots.revision.tex) (/usr/local/texlive/2025/texmf-dist/tex/latex/pgf/frontendlayer/tikz.sty (/usr/local/texlive/2025/texmf-dist/tex/latex/pgf/basiclayer/pgf.sty (/usr/local/texlive/2025/texmf-dist/tex/latex/pgf/utilities/pgfrcs.sty
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/utilities/pgfutil-common.tex) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/utilities/pgfutil-latex.def) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/utilities/pgfrcs.code.tex (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/pgf.revision.tex))) (/usr/local/texlive/2025/texmf-dist/tex/latex/pgf/basiclayer/pgfcore.sty (/usr/local/texlive/2025/texmf-dist/tex/latex/pgf/systemlayer/pgfsys.sty (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/systemlayer/pgfsys.code.tex (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/utilities/pgfkeys.code.tex (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/utilities/pgfkeyslibraryfiltered.code.tex)) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/systemlayer/pgf.cfg) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/systemlayer/pgfsys-pdftex.def (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/systemlayer/pgfsys-common-pdf.def)))
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/systemlayer/pgfsyssoftpath.code.tex) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/systemlayer/pgfsysprotocol.code.tex)) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcore.code.tex (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/math/pgfmath.code.tex (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/math/pgfmathutil.code.tex) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/math/pgfmathparser.code.tex) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.code.tex) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.basic.code.tex) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.trigonometric.code.tex) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.random.code.tex) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.comparison.code.tex)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.base.code.tex) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.round.code.tex) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.misc.code.tex) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.integerarithmetics.code.tex) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/math/pgfmathcalc.code.tex) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/math/pgfmathfloat.code.tex)) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/math/pgfint.code.tex) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepoints.code.tex) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathconstruct.code.tex) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathusage.code.tex) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcorescopes.code.tex)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcoregraphicstate.code.tex) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcoretransformations.code.tex) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcorequick.code.tex) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreobjects.code.tex) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathprocessing.code.tex) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcorearrows.code.tex) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreshade.code.tex) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreimage.code.tex) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreexternal.code.tex) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcorelayers.code.tex) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcoretransparency.code.tex)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepatterns.code.tex) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcorerdf.code.tex))) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/modules/pgfmoduleshapes.code.tex) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/modules/pgfmoduleplot.code.tex) (/usr/local/texlive/2025/texmf-dist/tex/latex/pgf/compatibility/pgfcomp-version-0-65.sty) (/usr/local/texlive/2025/texmf-dist/tex/latex/pgf/compatibility/pgfcomp-version-1-18.sty)) (/usr/local/texlive/2025/texmf-dist/tex/latex/pgf/utilities/pgffor.sty (/usr/local/texlive/2025/texmf-dist/tex/latex/pgf/utilities/pgfkeys.sty (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/utilities/pgfkeys.code.tex)) (/usr/local/texlive/2025/texmf-dist/tex/latex/pgf/math/pgfmath.sty (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/math/pgfmath.code.tex)) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/utilities/pgffor.code.tex))
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/frontendlayer/tikz/tikz.code.tex (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/libraries/pgflibraryplothandlers.code.tex) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/modules/pgfmodulematrix.code.tex) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibrarytopaths.code.tex))) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/pgfplots.code.tex (/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/pgfplotscore.code.tex (/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/sys/pgfplotssysgeneric.code.tex)) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/libs/pgfplotslibrary.code.tex) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/oldpgfcompatib/pgfplotsoldpgfsupp_loader.code.tex (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/libraries/pgflibraryfpu.code.tex)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/oldpgfcompatib/pgfplotsoldpgfsupp_pgfutil-common-lists.tex)) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/util/pgfplotsutil.code.tex (/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/liststructure/pgfplotsliststructure.code.tex) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/liststructure/pgfplotsliststructureext.code.tex) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/liststructure/pgfplotsarray.code.tex) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/liststructure/pgfplotsmatrix.code.tex) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/numtable/pgfplotstableshared.code.tex) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/liststructure/pgfplotsdeque.code.tex) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/util/pgfplotsbinary.code.tex (/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/util/pgfplotsbinary.data.code.tex))
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/util/pgfplotsutil.verb.code.tex) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/libs/pgflibrarypgfplots.surfshading.code.tex (/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/sys/pgflibrarypgfplots.surfshading.pgfsys-pdftex.def))) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/util/pgfplotscolormap.code.tex (/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/util/pgfplotscolor.code.tex)) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/pgfplotsstackedplots.code.tex) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/pgfplotsplothandlers.code.tex (/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/pgfplotsmeshplothandler.code.tex (/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/pgfplotsmeshplotimage.code.tex))) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/pgfplots.scaling.code.tex)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/pgfplotscoordprocessing.code.tex) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/pgfplots.errorbars.code.tex) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/pgfplots.markers.code.tex) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/pgfplotsticks.code.tex) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/pgfplots.paths.code.tex) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibrarydecorations.code.tex (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/modules/pgfmoduledecorations.code.tex)) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibrarydecorations.pathmorphing.code.tex (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/libraries/decorations/pgflibrarydecorations.pathmorphing.code.tex))
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibrarydecorations.pathreplacing.code.tex (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/libraries/decorations/pgflibrarydecorations.pathreplacing.code.tex)) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/libs/tikzlibrarypgfplots.contourlua.code.tex)) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibraryplotmarks.code.tex (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/libraries/pgflibraryplotmarks.code.tex))) (/usr/local/texlive/2025/texmf-dist/tex/generic/pgfplots/libs/tikzlibrarypgfplots.groupplots.code.tex (/usr/local/texlive/2025/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibrarycalc.code.tex)) (/usr/local/texlive/2025/texmf-dist/tex/latex/hyperref/hyperref.sty (/usr/local/texlive/2025/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty) (/usr/local/texlive/2025/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty)
+(/usr/local/texlive/2025/texmf-dist/tex/generic/pdfescape/pdfescape.sty) (/usr/local/texlive/2025/texmf-dist/tex/latex/hycolor/hycolor.sty) (/usr/local/texlive/2025/texmf-dist/tex/latex/hyperref/nameref.sty (/usr/local/texlive/2025/texmf-dist/tex/latex/refcount/refcount.sty) (/usr/local/texlive/2025/texmf-dist/tex/generic/gettitlestring/gettitlestring.sty (/usr/local/texlive/2025/texmf-dist/tex/latex/kvoptions/kvoptions.sty))) (/usr/local/texlive/2025/texmf-dist/tex/generic/stringenc/stringenc.sty) (/usr/local/texlive/2025/texmf-dist/tex/latex/hyperref/pd1enc.def) (/usr/local/texlive/2025/texmf-dist/tex/generic/intcalc/intcalc.sty) (/usr/local/texlive/2025/texmf-dist/tex/latex/hyperref/puenc.def) (/usr/local/texlive/2025/texmf-dist/tex/latex/url/url.sty) (/usr/local/texlive/2025/texmf-dist/tex/generic/bitset/bitset.sty (/usr/local/texlive/2025/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty))) (/usr/local/texlive/2025/texmf-dist/tex/latex/hyperref/hpdftex.def
+(/usr/local/texlive/2025/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty (/usr/local/texlive/2025/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty))) (/usr/local/texlive/2025/texmf-dist/tex/latex/lineno/lineno.sty) (/usr/local/texlive/2025/texmf-dist/tex/latex/listings/listings.sty (/usr/local/texlive/2025/texmf-dist/tex/latex/listings/lstpatch.sty) (/usr/local/texlive/2025/texmf-dist/tex/latex/listings/lstmisc.sty) (/usr/local/texlive/2025/texmf-dist/tex/latex/listings/listings.cfg))
+==> First Aid for listings.sty no longer applied!
+    Expected:
+        2024/09/23 1.10c (Carsten Heinz)
+    but found:
+        2025/11/14 1.11b (Carsten Heinz)
+    so I'm assuming it got fixed.
+(/usr/local/texlive/2025/texmf-dist/tex/latex/txfonts/t1txr.fd)
+No file "Worst-Case Transient Bounds for Constrained Electrohydraulic Anti-Roll Control of Heavy Vehicles via FIR-Augmented LQR and Exact Mixed-Hold Lifting_Revised_Highlighted".aux.
+(/usr/local/texlive/2025/texmf-dist/tex/latex/txfonts/omltxmi.fd) (/usr/local/texlive/2025/texmf-dist/tex/latex/txfonts/omstxsy.fd) (/usr/local/texlive/2025/texmf-dist/tex/latex/txfonts/omxtxex.fd) (/usr/local/texlive/2025/texmf-dist/tex/latex/txfonts/utxexa.fd) (/usr/local/texlive/2025/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+) (/usr/local/texlive/2025/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty (/usr/local/texlive/2025/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg))
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+(/usr/local/texlive/2025/texmf-dist/tex/latex/translations/translations-basic-dictionary-english.trsl) (/usr/local/texlive/2025/texmf-dist/tex/latex/microtype/mt-ptm.cfg)
+Package pgfplots notification 'compat/show suggested version=true': document has been generated with the most recent feature set (\pgfplotsset{compat=1.18}).
+
+(/usr/local/texlive/2025/texmf-dist/tex/latex/txfonts/t1txss.fd) (/usr/local/texlive/2025/texmf-dist/tex/latex/txfonts/ot1txr.fd) (/usr/local/texlive/2025/texmf-dist/tex/latex/txfonts/utxmia.fd) (/usr/local/texlive/2025/texmf-dist/tex/latex/amsfonts/umsa.fd) (/usr/local/texlive/2025/texmf-dist/tex/latex/microtype/mt-msa.cfg) (/usr/local/texlive/2025/texmf-dist/tex/latex/amsfonts/umsb.fd) (/usr/local/texlive/2025/texmf-dist/tex/latex/microtype/mt-msb.cfg) (/usr/local/texlive/2025/texmf-dist/tex/latex/txfonts/utxsyc.fd)
+
+Package lineno Warning: Line number reference failed, re-run to get it right.
+
+
+Package natbib Warning: Citation `sampson2003achievable' on page 1 undefined on input line 115.
+
+
+Package natbib Warning: Citation `sampson2003active' on page 1 undefined on input line 115.
+
+
+Package natbib Warning: Citation `yim2011game' on page 1 undefined on input line 117.
+
+
+Package natbib Warning: Citation `yim2011lmi' on page 1 undefined on input line 117.
+
+
+Package natbib Warning: Citation `yim2013' on page 1 undefined on input line 117.
+
+
+Package natbib Warning: Citation `varga2015' on page 1 undefined on input line 117.
+
+
+Package natbib Warning: Citation `nemeth2015' on page 1 undefined on input line 117.
+
+
+Package natbib Warning: Citation `gaspar2005' on page 1 undefined on input line 117.
+
+
+Package natbib Warning: Citation `vu2017' on page 1 undefined on input line 119.
+
+
+Package natbib Warning: Citation `vu2019lpv' on page 1 undefined on input line 119.
+
+
+Package natbib Warning: Citation `vu2019leakage' on page 1 undefined on input line 119.
+
+
+Package natbib Warning: Citation `jalali2018' on page 1 undefined on input line 121.
+
+
+Package natbib Warning: Citation `liang2024' on page 1 undefined on input line 121.
+
+
+Package natbib Warning: Citation `vu2023sensors' on page 1 undefined on input line 121.
+
+
+Package natbib Warning: Citation `tan2024observer' on page 1 undefined on input line 121.
+
+
+Package natbib Warning: Citation `oliveira2025' on page 1 undefined on input line 121.
+
+
+Package natbib Warning: Citation `lu2025' on page 1 undefined on input line 121.
+
+
+Package natbib Warning: Citation `sonnino2026' on page 1 undefined on input line 121.
+
+
+Package natbib Warning: Citation `huang2026' on page 1 undefined on input line 121.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `\<def>-command' on input line 122.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `\cnotenum' on input line 122.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `\<def>-command' on input line 122.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `\@corref' on input line 122.
+
+[1{/usr/local/texlive/2025/texmf-var/fonts/map/pdftex/updmap/pdftex.map}{/usr/local/texlive/2025/texmf-dist/fonts/enc/dvips/base/8r.enc}]
+
+Package natbib Warning: Citation `fergani2017integrated' on page 2 undefined on input line 123.
+
+
+Package natbib Warning: Citation `meng2018dualrate' on page 2 undefined on input line 123.
+
+
+Package natbib Warning: Citation `hu2020roll' on page 2 undefined on input line 123.
+
+
+Package natbib Warning: Citation `zhang2020semiactive' on page 2 undefined on input line 123.
+
+
+Package natbib Warning: Citation `zhang2024electrohydraulic' on page 2 undefined on input line 123.
+
+
+Package natbib Warning: Citation `nazemi2022ga' on page 2 undefined on input line 123.
+
+
+Package natbib Warning: Citation `najafi2022roll' on page 2 undefined on input line 123.
+
+
+Package natbib Warning: Citation `najafi2022fuzzy' on page 2 undefined on input line 123.
+
+
+Package natbib Warning: Citation `tan2024book' on page 2 undefined on input line 123.
+
+
+Package natbib Warning: Citation `chen2025survey' on page 2 undefined on input line 123.
+
+
+Package natbib Warning: Citation `mahmoodabadi2024suspension' on page 2 undefined on input line 123.
+
+
+Package natbib Warning: Citation `liu2024cps' on page 2 undefined on input line 123.
+
+
+Package natbib Warning: Citation `irawan2024pneumatic' on page 2 undefined on input line 123.
+
+
+Package natbib Warning: Citation `mehrasa2024pmsm' on page 2 undefined on input line 123.
+
+
+Package natbib Warning: Citation `berntorp2021' on page 2 undefined on input line 125.
+
+
+Package natbib Warning: Citation `chakrabarty2023' on page 2 undefined on input line 125.
+
+
+LaTeX Warning: Reference `tab:literature-comparison' on page 2 undefined on input line 128.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 148--148
+[]|\T1/txss/m/n/7 (+20) Hydraulic ac-tu-a-tor
+
+Package natbib Warning: Citation `vu2017' on page 2 undefined on input line 148.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 148--148
+[]|\T1/txss/m/n/7 (+20) Maneuver-based
+
+Underfull \hbox (badness 2012) in paragraph at lines 148--148
+[]|\T1/txss/m/n/7 (+20) LQR re-sponse on re-
+
+Underfull \hbox (badness 10000) in paragraph at lines 148--148
+[]|\T1/txss/m/n/7 (+20) Not re-ported as a
+
+Underfull \hbox (badness 1024) in paragraph at lines 148--148
+\T1/txss/m/n/7 (+20) steering-family sup-port
+
+Package natbib Warning: Citation `vu2019lpv' on page 2 undefined on input line 148.
+
+
+Package natbib Warning: Citation `vu2019leakage' on page 2 undefined on input line 148.
+
+
+Underfull \hbox (badness 2486) in paragraph at lines 148--148
+[]|$\OML/txmi/m/it/7 H[]$\T1/txss/m/n/7 (+20) /LPV and leak-
+
+Underfull \hbox (badness 10000) in paragraph at lines 148--148
+[]|\T1/txss/m/n/7 (+20) Electrohydraulic
+
+Underfull \hbox (badness 10000) in paragraph at lines 148--148
+[]|\T1/txss/m/n/7 (+20) Robust
+
+Underfull \hbox (badness 10000) in paragraph at lines 148--148
+\T1/txss/m/n/7 (+20) weighted/parameter-
+
+Underfull \hbox (badness 5189) in paragraph at lines 148--148
+[]|\T1/txss/m/n/7 (+20) Not re-ported for the
+
+Underfull \hbox (badness 1360) in paragraph at lines 148--148
+\T1/txss/m/n/7 (+20) present tran-sient poly-
+
+Package natbib Warning: Citation `jalali2018' on page 2 undefined on input line 148.
+
+
+Package natbib Warning: Citation `oliveira2025' on page 2 undefined on input line 148.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 148--148
+[]|\T1/txss/m/n/7 (+20) Model- and
+
+Underfull \hbox (badness 10000) in paragraph at lines 148--148
+\T1/txss/m/n/7 (+20) application-
+
+Underfull \hbox (badness 4899) in paragraph at lines 148--148
+[]|\T1/txss/m/n/7 (+20) Receding-horizon con-
+
+Underfull \hbox (badness 10000) in paragraph at lines 148--148
+[]|\T1/txss/m/n/7 (+20) Trajectory pre-dic-tion,
+
+Underfull \hbox (badness 10000) in paragraph at lines 148--148
+[]|\T1/txss/m/n/7 (+20) Depends on the
+
+Package natbib Warning: Citation `tan2024observer' on page 2 undefined on input line 148.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 148--148
+[]|\T1/txss/m/n/7 (+20) Observer-based
+
+Underfull \hbox (badness 10000) in paragraph at lines 148--148
+[]|\T1/txss/m/n/7 (+20) Model-specific
+
+Underfull \hbox (badness 10000) in paragraph at lines 148--148
+[]|\T1/txss/m/n/7 (+20) LQR with es-ti-mated
+
+Underfull \hbox (badness 2781) in paragraph at lines 148--148
+[]|\T1/txss/m/n/7 (+20) Not re-ported as a
+
+Underfull \hbox (badness 1132) in paragraph at lines 148--148
+\T1/txss/m/n/7 (+20) one-sided rear sup-
+
+Package natbib Warning: Citation `berntorp2021' on page 2 undefined on input line 148.
+
+
+Package natbib Warning: Citation `chakrabarty2023' on page 2 undefined on input line 148.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 148--148
+[]|\T1/txss/m/n/7 (+20) Vehicle/actuator
+
+Underfull \hbox (badness 4036) in paragraph at lines 148--148
+\T1/txss/m/n/7 (+20) port bound eval-u-ated
+
+Underfull \hbox (badness 5696) in paragraph at lines 148--148
+[]|\T1/txss/m/n/7 (+20) No one-sided rear
+
+Underfull \hbox (badness 10000) in paragraph at lines 148--148
+\T1/txss/m/n/7 (+20) LTR cer-tifi-cate
+
+Package natbib Warning: Citation `huang2026' on page 2 undefined on input line 148.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 148--148
+[]|\T1/txss/m/n/7 (+20) Coordinated
+
+Overfull \hbox (1.69943pt too wide) in paragraph at lines 148--148
+\T1/txss/m/n/7 (-20) suspension/stabilizer-
+
+Underfull \hbox (badness 10000) in paragraph at lines 148--148
+[]|\T1/txss/m/n/7 (+20) No continuous-time
+
+Underfull \hbox (badness 10000) in paragraph at lines 148--148
+\T1/txss/m/n/7 (+20) support-LP en-clo-sure
+
+Underfull \hbox (badness 5696) in paragraph at lines 148--148
+[]|\T1/txss/m/n/7 (+20) No one-sided rear
+
+Underfull \hbox (badness 2384) in paragraph at lines 148--148
+\T1/txss/m/n/7 (+20) draulic model and
+
+Underfull \hbox (badness 10000) in paragraph at lines 148--148
+[]|\T1/txss/m/n/7 (+20) Explicit one-sided
+
+Underfull \hbox (badness 10000) in paragraph at lines 148--148
+\T1/txss/m/n/7 (+20) rear-witness con-
+
+Package natbib Warning: Citation `goulart2006' on page 2 undefined on input line 151.
+
+
+Package natbib Warning: Citation `boyd2004' on page 2 undefined on input line 151.
+
+
+Underfull \hbox (badness 1264) in paragraph at lines 155--156
+[]\T1/txr/bx/n/10 (+20) Continuous-time bounds over the de-clared steer-
+[2]
+
+Package natbib Warning: Citation `vu2017' on page 3 undefined on input line 167.
+
+
+LaTeX Warning: Reference `tab:sign-convention' on page 3 undefined on input line 176.
+
+
+Package natbib Warning: Citation `vu2017' on page 3 undefined on input line 176.
+
+[3]
+
+Package natbib Warning: Citation `vu2017' on page 4 undefined on input line 228.
+
+
+Package natbib Warning: Citation `vu2017' on page 4 undefined on input line 233.
+
+
+LaTeX Warning: Reference `tab:validation' on page 4 undefined on input line 235.
+
+
+LaTeX Warning: Reference `fig:validation' on page 4 undefined on input line 235.
+
+
+LaTeX Warning: Reference `sec:results' on page 4 undefined on input line 235.
+
+[4]
+
+LaTeX Warning: Reference `tab:limits' on page 5 undefined on input line 283.
+
+
+LaTeX Warning: Reference `tab:limits' on page 5 undefined on input line 320.
+
+[5 <./figures/reference_validation.png>]
+
+Package natbib Warning: Citation `goulart2006' on page 6 undefined on input line 366.
+
+
+Package natbib Warning: Citation `boyd2004' on page 6 undefined on input line 366.
+
+
+LaTeX Warning: Reference `eq:support-dual-correction' on page 6 undefined on input line 372.
+
+[6]
+
+LaTeX Warning: Reference `fig:certification-architecture' on page 7 undefined on input line 390.
+
+
+Underfull \hbox (badness 1221) in paragraph at lines 390--391
+\T1/txr/m/n/10 (+20) Machine-readable out-puts use JavaScript Ob-ject No-ta-tion
+
+LaTeX Warning: Reference `tab:certificate-scope' on page 7 undefined on input line 403.
+
+(./tables/certificate_scope.tex) (./tables/certificate_scope.tex) (./tables/certificate_scope.tex)
+
+Package natbib Warning: Citation `sobol1967' on page 7 undefined on input line 438.
+
+
+Package natbib Warning: Citation `owen1998' on page 7 undefined on input line 438.
+
+
+LaTeX Warning: Reference `eq:steering-set' on page 7 undefined on input line 438.
+
+
+LaTeX Warning: Reference `eq:steering-set' on page 7 undefined on input line 443.
+
+
+LaTeX Warning: Reference `tab:authority-brackets' on page 7 undefined on input line 447.
+
+
+Overfull \hbox (24.21411pt too wide) in paragraph at lines 455--468
+ [][] 
+
+LaTeX Warning: Reference `tab:nominal-fairness' on page 7 undefined on input line 472.
+
+[7]
+
+LaTeX Warning: Reference `tab:nominal-fairness' on page 8 undefined on input line 474.
+
+
+LaTeX Warning: Reference `fig:nominal-fairness' on page 8 undefined on input line 474.
+
+
+LaTeX Warning: Reference `tab:actuator-audit' on page 8 undefined on input line 503.
+
+
+LaTeX Warning: Reference `tab:mesh-refinement' on page 8 undefined on input line 525.
+
+[8 <./figures/certification_architecture.png>] (./outputs/package1/systematic_discrete_lqr_search.tex)
+
+LaTeX Warning: Reference `tab:step1c-trajectory-summary' on page 9 undefined on input line 558.
+
+
+LaTeX Warning: Reference `tab:step1c-trajectory-summary' on page 9 undefined on input line 561.
+
+(./outputs/package1/constrained_controller_trajectory_metrics.tex) [9 <./figures/nominal_fairness.png>] (./outputs/package1/hydraulic_power_energy_front_witness_summary.tex)
+
+LaTeX Warning: Reference `tab:envelope-summary' on page 10 undefined on input line 582.
+
+
+LaTeX Warning: Reference `fig:envelope-summary' on page 10 undefined on input line 582.
+
+
+LaTeX Warning: Reference `eq:rear-proof' on page 10 undefined on input line 617.
+
+
+LaTeX Warning: Reference `fig:rear-certificate' on page 10 undefined on input line 617.
+
+
+Package natbib Warning: Citation `highs2018' on page 10 undefined on input line 632.
+
+
+Package natbib Warning: Citation `scipy2020' on page 10 undefined on input line 632.
+
+[10] [11 <./figures/operating_envelope_summary.png>]
+
+LaTeX Warning: Reference `tab:rear-error-budget' on page 12 undefined on input line 638.
+
+
+LaTeX Warning: Reference `fig:rear-error-budget' on page 12 undefined on input line 638.
+
+(./tables/rear_error_budget_table.tex)
+
+LaTeX Warning: Reference `tab:rear-reserve-tradeoff' on page 12 undefined on input line 779.
+
+
+LaTeX Warning: Reference `fig:rear-reserve-tradeoff' on page 12 undefined on input line 779.
+
+(./tables/table_rear_reserve_tradeoff.tex)
+
+LaTeX Warning: Reference `tab:sensitivity-fir-horizon' on page 12 undefined on input line 808.
+
+
+LaTeX Warning: Reference `tab:sensitivity-delay' on page 12 undefined on input line 808.
+
+
+LaTeX Warning: Reference `tab:sensitivity-hydraulic' on page 12 undefined on input line 808.
+
+
+LaTeX Warning: Reference `fig:fixed-sensitivity' on page 12 undefined on input line 808.
+
+
+LaTeX Warning: Reference `fig:delay-hydraulic-sensitivity' on page 12 undefined on input line 808.
+
+(./tables/sensitivity_fir_horizon.tex)
+
+LaTeX Warning: Reference `tab:rear-reserve-tradeoff' on page 12 undefined on input line 823.
+
+(./tables/sensitivity_delay.tex) (./tables/sensitivity_hydraulic.tex)
+
+LaTeX Warning: Reference `sec:envelope' on page 12 undefined on input line 882.
+
+
+LaTeX Warning: Reference `eq:payload' on page 12 undefined on input line 882.
+
+
+Package natbib Warning: Citation `sobol1967' on page 12 undefined on input line 889.
+
+
+Package natbib Warning: Citation `owen1998' on page 12 undefined on input line 889.
+
+[12 <./figures/rear_certificate.png>] [13 <./figures/rear_reserve_tradeoff.png>] [14 <./figures/fixed_sensitivity_summary.png> <./figures/delay_hydraulic_summary.png>]
+
+LaTeX Warning: Reference `fig:step2a-sensitivity' on page 15 undefined on input line 893.
+
+[15] (./outputs/package2/la_sensitivity.tex)
+
+LaTeX Warning: Reference `tab:combined-robustness' on page 16 undefined on input line 912.
+
+
+LaTeX Warning: Reference `fig:combined-robustness' on page 16 undefined on input line 912.
+
+
+Underfull \hbox (badness 1112) in paragraph at lines 988--990
+\T1/txss/m/n/10 (+20) All com-bi-na-tion counts are pro-vided in Sup-ple-men-tary
+[16]
+
+LaTeX Warning: Reference `tab:combined-robustness' on page 17 undefined on input line 991.
+
+
+LaTeX Warning: Reference `fig:combined-robustness' on page 17 undefined on input line 991.
+
+[17 <./figures/package2_plant_payload_sensitivity.png>] (./tables/table_combined_robustness_summary.tex)
+
+LaTeX Warning: Reference `tab:delay-aware-summary' on page 18 undefined on input line 1014.
+
+
+LaTeX Warning: Reference `fig:delay-aware-design' on page 18 undefined on input line 1014.
+
+(./tables/delay_aware_summary.tex)
+
+LaTeX Warning: Reference `tab:step3a-delay' on page 18 undefined on input line 1038.
+
+
+LaTeX Warning: Reference `tab:step3a-jitter' on page 18 undefined on input line 1038.
+
+
+LaTeX Warning: Reference `tab:step3a-hydraulic-tradeoff' on page 18 undefined on input line 1041.
+
+
+LaTeX Warning: Reference `tab:step3a-hydraulic-corners' on page 18 undefined on input line 1041.
+
+
+LaTeX Warning: Reference `fig:package3-summary' on page 18 undefined on input line 1044.
+
+(./outputs/package3/delay_static_sweep.tex) (./outputs/package3/delay_jitter_trajectories.tex) (./outputs/package3/hydraulic_nominal_tradeoff.tex) (./outputs/package3/hydraulic_selected_corner_summary.tex) (./outputs/package3/speed_schedule_42_summary.tex) (./outputs/package3/speed_schedule_dense_summary.tex)
+
+LaTeX Warning: Reference `tab:nonlinear-cases' on page 18 undefined on input line 1095.
+
+
+LaTeX Warning: Reference `fig:nonlinear-critical-cases' on page 18 undefined on input line 1095.
+
+
+Underfull \hbox (badness 3029) in paragraph at lines 1095--1096
+\T1/txr/m/n/10 (+20) transfer-sensitive tyre sat-u-ra-tion, cur-rent and spool-flow
+[18 <./figures/package2b_init_horizon_fir.png>] [19 <./figures/combined_robustness_summary.png>] [20 <./figures/delay_aware_design.png>] (./tables/nonlinear_cases.tex)
+
+LaTeX Warning: Reference `tab:step3b-observer' on page 21 undefined on input line 1119.
+
+
+Underfull \hbox (badness 1043) in paragraph at lines 1119--1120
+[]\T1/txss/m/n/10 (+20) The output-feedback di-ag-nos-tic mea-sures yaw rate,
+
+Underfull \hbox (badness 1248) in paragraph at lines 1119--1120
+\T1/txss/m/n/10 (+20) roll rate, body roll, lat-eral ac-cel-er-a-tion, and front/rear
+
+Underfull \hbox (badness 1275) in paragraph at lines 1119--1120
+\T1/txss/m/n/10 (+20) from a dis-crete al-ge-braic Ric-cati equa-tion. With the
+
+Underfull \hbox (badness 1603) in paragraph at lines 1119--1120
+\T1/txss/m/n/10 (+20) while the rear-reserve FIR reaches $\OT1/txr/m/n/10 (+20) 0\OML/txmi/m/it/10 :\OT1/txr/m/n/10 (+20) 054461\OML/txmi/m/it/10 =\OT1/txr/m/n/10 (+20) 0\OML/txmi/m/it/10 :\OT1/txr/m/n/10 (+20) 019203$
+
+Underfull \hbox (badness 1540) in paragraph at lines 1119--1120
+\T1/txss/m/n/10 (+20) in-cre-ment $\OT1/txr/m/n/10 (+20) 0\OML/txmi/m/it/10 :\OT1/txr/m/n/10 (+20) 0908$\T1/txss/m/n/10 (+20) ) and reaches rear-tyre-slip uti-liza-tion
+(./outputs/package3/observer_summary.tex
+Underfull \hbox (badness 3158) in paragraph at lines 9--9
+[]|\T1/txr/m/n/7 (+20) 75 km/h pay-load mis-
+
+Underfull \hbox (badness 3158) in paragraph at lines 14--14
+[]|\T1/txr/m/n/7 (+20) 75 km/h pay-load mis-
+)
+Overfull \hbox (19.42416pt too wide) in paragraph at lines 1--1126
+ [][] 
+
+LaTeX Warning: Reference `tab:step3b-nonlinear' on page 21 undefined on input line 1129.
+
+[21 <./figures/package3_delay_hydraulic_scheduling.png>] [22 <./figures/nonlinear_critical_cases.png>] (./outputs/package3/nonlinear_summary.tex
+Underfull \hbox (badness 10000) in paragraph at lines 7--7
+[]|\T1/txr/m/n/7 (+20) Nominal double-lane
+
+Underfull \hbox (badness 10000) in paragraph at lines 12--12
+[]|\T1/txr/m/n/7 (+20) High-payload sine-with-
+
+Underfull \hbox (badness 10000) in paragraph at lines 15--15
+[]|\T1/txr/m/n/7 (+20) High-payload re-peated
+
+Underfull \hbox (badness 3884) in paragraph at lines 16--16
+[]|\T1/txr/m/n/7 (+20) Low fric-tion; 16-mA
+)
+
+LaTeX Warning: Reference `tab:complexity-performance' on page 23 undefined on input line 1147.
+
+(./tables/complexity_implementation.tex) (./tables/complexity_performance.tex)
+
+Package natbib Warning: Citation `vu2017' on page 23 undefined on input line 1180.
+
+
+Package natbib Warning: Citation `vu2019lpv' on page 23 undefined on input line 1180.
+
+
+Package natbib Warning: Citation `vu2019leakage' on page 23 undefined on input line 1180.
+
+
+Package natbib Warning: Citation `oliveira2025' on page 23 undefined on input line 1180.
+
+
+Package natbib Warning: Citation `sonnino2026' on page 23 undefined on input line 1180.
+
+
+Package natbib Warning: Citation `huang2026' on page 23 undefined on input line 1180.
+
+
+Package natbib Warning: Citation `sampson2003achievable' on page 23 undefined on input line 1182.
+
+
+Package natbib Warning: Citation `sampson2003active' on page 23 undefined on input line 1182.
+
+
+LaTeX Warning: Reference `tab:step3b-observer' on page 23 undefined on input line 1191.
+
+
+LaTeX Warning: Reference `fig:step3b-observer-nonlinear' on page 23 undefined on input line 1191.
+
+[23] [24 <./figures/package3_observer_nonlinear_summary.png>] [25]
+Underfull \hbox (badness 10000) in paragraph at lines 1235--1236
+\T1/txr/m/n/10 (+20) repos-i-tory: []$\T1/cmtt/m/n/10 https : / / github . com / alisalimnezhad /
+[26{/usr/local/texlive/2025/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc}]
+No file "Worst-Case Transient Bounds for Constrained Electrohydraulic Anti-Roll Control of Heavy Vehicles via FIR-Augmented LQR and Exact Mixed-Hold Lifting_Revised_Highlighted".bbl.
+
+Package natbib Warning: There were undefined citations.
+
+[27] (./Worst-Case Transient Bounds for Constrained Electrohydraulic Anti-Roll Control of Heavy Vehicles via FIR-Augmented LQR and Exact Mixed-Hold Lifting_Revised_Highlighted.aux)
+
+LaTeX Warning: There were undefined references.
+
+
+LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
+
+
+Package rerunfilecheck Warning: File `"Worst-Case Transient Bounds for Constrained Electrohydraulic Anti-Roll Control of Heavy Vehicles via FIR-Augmented LQR and Exact Mixed-Hold Lifting_Revised_Highlighted".out' has changed.
+(rerunfilecheck)                Rerun to get outlines right
+(rerunfilecheck)                or use package `bookmark'.
+
+ )
+(see the transcript file for additional information)</usr/local/texlive/2025/texmf-dist/fonts/type1/public/txfonts/rtxb.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/txfonts/rtxi.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/txfonts/rtxmi.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/txfonts/rtxr.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/cm-super/sftt1000.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/txfonts/txex.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/txfonts/txsy.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/urw/helvetic/uhvr8a.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/urw/times/utmb8a.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/urw/times/utmr8a.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/urw/times/utmri8a.pfb>
+Output written on "Worst-Case Transient Bounds for Constrained Electrohydraulic Anti-Roll Control of Heavy Vehicles via FIR-Augmented LQR and Exact Mixed-Hold Lifting_Revised_Highlighted.pdf" (27 pages, 7976073 bytes).
+Transcript written on "Worst-Case Transient Bounds for Constrained Electrohydraulic Anti-Roll Control of Heavy Vehicles via FIR-Augmented LQR and Exact Mixed-Hold Lifting_Revised_Highlighted.log".

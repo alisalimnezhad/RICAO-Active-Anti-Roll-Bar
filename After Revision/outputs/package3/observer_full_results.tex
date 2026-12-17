@@ -1,0 +1,52 @@
+\begin{longtable}{p{2.4cm}p{2.4cm}p{2.8cm}rrrrrrrrr}
+\caption{Output-feedback trajectory maxima and state-estimation RMSE; summaries include the legal critical witnesses and detailed rows also include the out-of-family reference trace.}\label{tab:supp-step3b-observer-records}\\
+\toprule
+Controller & Steering & Estimator case & $R_F$ & $R_R$ & $I_{max}$ & $I_{cmd}$ & $u_{nonLTR}$ & $e_{\beta}$ (deg) & $e_{uF}$ (deg) & $e_{uR}$ (deg) & Feasible \\
+\midrule
+\endfirsthead
+\toprule
+Controller & Steering & Estimator case & $R_F$ & $R_R$ & $I_{max}$ & $I_{cmd}$ & $u_{nonLTR}$ & $e_{\beta}$ (deg) & $e_{uF}$ (deg) & $e_{uR}$ (deg) & Feasible \\
+\midrule
+\endhead
+Sampled LQR & Front-LTR witness & Full-state reference & 0.15182 & 0.020437 & 3.9471 & 3.9471 & 0.73309 & 0 & 0 & 0 & yes \\
+Sampled LQR & Front-LTR witness & Noiseless observer & 0.15182 & 0.020437 & 3.9471 & 3.9471 & 0.73309 & 3.2667e-16 & 1.6713e-16 & 3.2136e-16 & yes \\
+Sampled LQR & Front-LTR witness & Initial estimation error & 0.15225 & 0.048085 & 20 & 50.327 & 0.95191 & 0.016075 & 0.0133 & 0.013289 & no \\
+Sampled LQR & Front-LTR witness & Sensor noise and bias & 0.15635 & 0.023223 & 6.1907 & 6.1907 & 0.73352 & 0.003928 & 0.0056861 & 0.00169 & yes \\
+Sampled LQR & Front-LTR witness & 75 km/h payload mismatch & 0.20341 & 0.09136 & 6.7667 & 6.7667 & 0.89954 & 0.22643 & 0.082089 & 0.073897 & yes \\
+Fixed 5\% rear-reserve FIR & Front-LTR witness & Full-state reference & 0.054461 & 0.019132 & 16.412 & 16.412 & 0.73301 & 0 & 0 & 0 & yes \\
+Fixed 5\% rear-reserve FIR & Front-LTR witness & Noiseless observer & 0.054461 & 0.019132 & 16.412 & 16.412 & 0.73301 & 3.4241e-16 & 1.9988e-16 & 1.3163e-16 & yes \\
+Fixed 5\% rear-reserve FIR & Front-LTR witness & Initial estimation error & 0.054453 & 0.05436 & 20 & 53.236 & 0.95191 & 0.016075 & 0.0133 & 0.013289 & no \\
+Fixed 5\% rear-reserve FIR & Front-LTR witness & Sensor noise and bias & 0.058799 & 0.022283 & 16.42 & 16.42 & 0.73377 & 0.0030794 & 0.0058418 & 0.0013487 & yes \\
+Fixed 5\% rear-reserve FIR & Front-LTR witness & 75 km/h payload mismatch & 0.096326 & 0.083244 & 18.004 & 18.004 & 0.8992 & 0.22571 & 0.081496 & 0.073536 & yes \\
+Sampled LQR & Rear-LTR witness & Full-state reference & 0.15182 & 0.020437 & 4.7052 & 4.7052 & 0.72731 & 0 & 0 & 0 & yes \\
+Sampled LQR & Rear-LTR witness & Noiseless observer & 0.15182 & 0.020437 & 4.7052 & 4.7052 & 0.72731 & 3.6588e-16 & 1.872e-16 & 3.288e-16 & yes \\
+Sampled LQR & Rear-LTR witness & Initial estimation error & 0.15225 & 0.048085 & 20 & 50.327 & 0.95191 & 0.016075 & 0.0133 & 0.013289 & no \\
+Sampled LQR & Rear-LTR witness & Sensor noise and bias & 0.1571 & 0.024063 & 6.233 & 6.233 & 0.72822 & 0.0039128 & 0.0054566 & 0.0013649 & yes \\
+Sampled LQR & Rear-LTR witness & 75 km/h payload mismatch & 0.20357 & 0.091859 & 7.2603 & 7.2603 & 0.89486 & 0.22227 & 0.081133 & 0.07338 & yes \\
+Fixed 5\% rear-reserve FIR & Rear-LTR witness & Full-state reference & 0.054225 & 0.019203 & 14.101 & 14.101 & 0.72731 & 0 & 0 & 0 & yes \\
+Fixed 5\% rear-reserve FIR & Rear-LTR witness & Noiseless observer & 0.054225 & 0.019203 & 14.101 & 14.101 & 0.72731 & 3.3297e-16 & 2.0797e-16 & 1.356e-16 & yes \\
+Fixed 5\% rear-reserve FIR & Rear-LTR witness & Initial estimation error & 0.053052 & 0.05436 & 20 & 53.236 & 0.95191 & 0.016075 & 0.0133 & 0.013289 & no \\
+Fixed 5\% rear-reserve FIR & Rear-LTR witness & Sensor noise and bias & 0.054317 & 0.017951 & 18.114 & 18.114 & 0.7433 & 0.0036481 & 0.0050382 & 0.0014401 & yes \\
+Fixed 5\% rear-reserve FIR & Rear-LTR witness & 75 km/h payload mismatch & 0.095396 & 0.082321 & 13.906 & 13.906 & 0.89496 & 0.22299 & 0.08013 & 0.072469 & yes \\
+Sampled LQR & Peak-current witness & Full-state reference & 0.15182 & 0.020437 & 4.4306 & 4.4306 & 0.72728 & 0 & 0 & 0 & yes \\
+Sampled LQR & Peak-current witness & Noiseless observer & 0.15182 & 0.020437 & 4.4306 & 4.4306 & 0.72728 & 2.5286e-16 & 1.4571e-16 & 2.8834e-16 & yes \\
+Sampled LQR & Peak-current witness & Initial estimation error & 0.15225 & 0.048085 & 20 & 50.327 & 0.95191 & 0.016075 & 0.0133 & 0.013289 & no \\
+Sampled LQR & Peak-current witness & Sensor noise and bias & 0.15505 & 0.0217 & 4.4517 & 4.4517 & 0.72772 & 0.0036635 & 0.0044977 & 0.0013258 & yes \\
+Sampled LQR & Peak-current witness & 75 km/h payload mismatch & 0.1988 & 0.088807 & 6.4779 & 6.4779 & 0.89425 & 0.18359 & 0.066899 & 0.060149 & yes \\
+Fixed 5\% rear-reserve FIR & Peak-current witness & Full-state reference & 0.054417 & 0.019132 & 19.381 & 19.381 & 0.75694 & 0 & 0 & 0 & yes \\
+Fixed 5\% rear-reserve FIR & Peak-current witness & Noiseless observer & 0.054417 & 0.019132 & 19.381 & 19.381 & 0.75694 & 3.0233e-16 & 1.75e-16 & 1.6675e-16 & yes \\
+Fixed 5\% rear-reserve FIR & Peak-current witness & Initial estimation error & 0.05443 & 0.05436 & 20 & 53.236 & 0.95191 & 0.016075 & 0.0133 & 0.013289 & no \\
+Fixed 5\% rear-reserve FIR & Peak-current witness & Sensor noise and bias & 0.056905 & 0.021923 & 18.717 & 18.717 & 0.75188 & 0.0037642 & 0.0050815 & 0.0012849 & yes \\
+Fixed 5\% rear-reserve FIR & Peak-current witness & 75 km/h payload mismatch & 0.089677 & 0.078224 & 19.847 & 19.847 & 0.89487 & 0.18597 & 0.066105 & 0.059097 & yes \\
+Sampled LQR & Published reference (out of family) & Full-state reference & 0.31285 & 0.042029 & 5.3577 & 5.3577 & 1.17 & 0 & 0 & 0 & no \\
+Sampled LQR & Published reference (out of family) & Noiseless observer & 0.31285 & 0.042029 & 5.3577 & 5.3577 & 1.17 & 2.9489e-16 & 1.3492e-16 & 2.9806e-16 & no \\
+Sampled LQR & Published reference (out of family) & Initial estimation error & 0.31295 & 0.042152 & 20 & 50.924 & 1.17 & 0.016075 & 0.0133 & 0.013289 & no \\
+Sampled LQR & Published reference (out of family) & Sensor noise and bias & 0.3152 & 0.04355 & 7.019 & 7.019 & 1.17 & 0.003942 & 0.0061429 & 0.0018085 & no \\
+Sampled LQR & Published reference (out of family) & 75 km/h payload mismatch & 0.30822 & 0.074625 & 6.8909 & 6.8909 & 1.3695 & 0.17689 & 0.04045 & 0.046024 & no \\
+Fixed 5\% rear-reserve FIR & Published reference (out of family) & Full-state reference & 0.090066 & 0.031879 & 7.0318 & 7.0318 & 1.1626 & 0 & 0 & 0 & no \\
+Fixed 5\% rear-reserve FIR & Published reference (out of family) & Noiseless observer & 0.090066 & 0.031879 & 7.0318 & 7.0318 & 1.1626 & 3.4046e-16 & 2.1941e-16 & 3.0696e-16 & no \\
+Fixed 5\% rear-reserve FIR & Published reference (out of family) & Initial estimation error & 0.090215 & 0.041789 & 20 & 50.923 & 1.1626 & 0.016075 & 0.0133 & 0.013289 & no \\
+Fixed 5\% rear-reserve FIR & Published reference (out of family) & Sensor noise and bias & 0.096001 & 0.032605 & 10.252 & 10.252 & 1.1625 & 0.0033398 & 0.0058722 & 0.0011196 & no \\
+Fixed 5\% rear-reserve FIR & Published reference (out of family) & 75 km/h payload mismatch & 0.09439 & 0.05984 & 14.061 & 14.061 & 1.3615 & 0.17722 & 0.039696 & 0.046538 & no \\
+\bottomrule
+\end{longtable}

@@ -1,0 +1,63 @@
+AARB_ARTICLE_1_Submit_Files/AI_detection_Worst-case transient bounds_____.pdf: OK
+AARB_ARTICLE_1_Submit_Files/Cover_Letter_Worst-case transient bounds_____.tex: OK
+AARB_ARTICLE_1_Submit_Files/Graphical_Abstract_Worst-case transient bounds_____.png: OK
+AARB_ARTICLE_1_Submit_Files/Highlights_Worst-case transient bounds_____.txt: OK
+AARB_ARTICLE_1_Submit_Files/Novelty_Statement_Worst-case transient bounds_____.txt: OK
+AARB_ARTICLE_1_Submit_Files/README_Code_Documentation.tex: OK
+AARB_ARTICLE_1_Submit_Files/Supplementary_Material_Worst-case transient bounds_____.tex: OK
+AARB_ARTICLE_1_Submit_Files/Title_Page_Worst-case transient bounds_____.tex: OK
+AARB_ARTICLE_1_Submit_Files/Worst-Case Transient Bounds for Constrained Electrohydraulic Anti-Roll Control of Heavy Vehicles via FIR-Augmented LQR and Exact Mixed-Hold Lifting.tex: OK
+AARB_ARTICLE_1_Submit_Files/figures/Mesh_refinement_of_limiting.png: OK
+AARB_ARTICLE_1_Submit_Files/figures/certification_architecture.png: OK
+AARB_ARTICLE_1_Submit_Files/figures/certification_architecture_2.png: OK
+AARB_ARTICLE_1_Submit_Files/figures/certification_architecture_3.png: OK
+AARB_ARTICLE_1_Submit_Files/figures/combined_robustness_summary.png: OK
+AARB_ARTICLE_1_Submit_Files/figures/delay_aware_design.png: OK
+AARB_ARTICLE_1_Submit_Files/figures/delay_hydraulic_summary.png: OK
+AARB_ARTICLE_1_Submit_Files/figures/domain_screen.png: OK
+AARB_ARTICLE_1_Submit_Files/figures/envelope_tradeoffs.png: OK
+AARB_ARTICLE_1_Submit_Files/figures/fixed_sensitivity_summary.png: OK
+AARB_ARTICLE_1_Submit_Files/figures/model_bank_comparison.png: OK
+AARB_ARTICLE_1_Submit_Files/figures/nominal_fairness.png: OK
+AARB_ARTICLE_1_Submit_Files/figures/nominal_fairness_2.png: OK
+AARB_ARTICLE_1_Submit_Files/figures/nominal_pareto.png: OK
+AARB_ARTICLE_1_Submit_Files/figures/nominal_pareto_2.png: OK
+AARB_ARTICLE_1_Submit_Files/figures/nonlinear_critical_cases.png: OK
+AARB_ARTICLE_1_Submit_Files/figures/operating_envelope_summary.png: OK
+AARB_ARTICLE_1_Submit_Files/figures/operating_envelope_summary_2.png: OK
+AARB_ARTICLE_1_Submit_Files/figures/rear_certificate.png: OK
+AARB_ARTICLE_1_Submit_Files/figures/rear_certificate_2.png: OK
+AARB_ARTICLE_1_Submit_Files/figures/rear_reserve_tradeoff.png: OK
+AARB_ARTICLE_1_Submit_Files/figures/reference_validation.png: OK
+AARB_ARTICLE_1_Submit_Files/generate_graphical_abstract.py: OK
+AARB_ARTICLE_1_Submit_Files/references.bib: OK
+AARB_ARTICLE_1_Submit_Files/tables/Table_01_Implemented_coordinates.csv: OK
+AARB_ARTICLE_1_Submit_Files/tables/Table_02_RMS_comparison.csv: OK
+AARB_ARTICLE_1_Submit_Files/tables/Table_03_Declared_continuous.csv: OK
+AARB_ARTICLE_1_Submit_Files/tables/Table_04_Scope_of_numerical.csv: OK
+AARB_ARTICLE_1_Submit_Files/tables/Table_05_Nominal_performance.csv: OK
+AARB_ARTICLE_1_Submit_Files/tables/Table_06_Nominal_axle.csv: OK
+AARB_ARTICLE_1_Submit_Files/tables/Table_07_Nominal_continuous.csv: OK
+AARB_ARTICLE_1_Submit_Files/tables/Table_08_Certification.csv: OK
+AARB_ARTICLE_1_Submit_Files/tables/Table_09_Operating_envelope.csv: OK
+AARB_ARTICLE_1_Submit_Files/tables/Table_10_Error_budget.csv: OK
+AARB_ARTICLE_1_Submit_Files/tables/Table_11_Rear_reserve_.csv: OK
+AARB_ARTICLE_1_Submit_Files/tables/Table_12_Sensitivity_to.csv: OK
+AARB_ARTICLE_1_Submit_Files/tables/Table_13_Fixed_.csv: OK
+AARB_ARTICLE_1_Submit_Files/tables/Table_14_Hydraulic.csv: OK
+AARB_ARTICLE_1_Submit_Files/tables/Table_15_Combined_plant.csv: OK
+AARB_ARTICLE_1_Submit_Files/tables/Table_16_Fixed_and.csv: OK
+AARB_ARTICLE_1_Submit_Files/tables/Table_17_Critical_case.csv: OK
+AARB_ARTICLE_1_Submit_Files/tables/Table_18a_Controller_.csv: OK
+AARB_ARTICLE_1_Submit_Files/tables/Table_18b_Controller_.csv: OK
+AARB_ARTICLE_1_Submit_Files/tables/certificate_scope.tex: OK
+AARB_ARTICLE_1_Submit_Files/tables/complexity_implementation.tex: OK
+AARB_ARTICLE_1_Submit_Files/tables/complexity_performance.tex: OK
+AARB_ARTICLE_1_Submit_Files/tables/delay_aware_summary.tex: OK
+AARB_ARTICLE_1_Submit_Files/tables/nonlinear_cases.tex: OK
+AARB_ARTICLE_1_Submit_Files/tables/rear_error_budget_table.tex: OK
+AARB_ARTICLE_1_Submit_Files/tables/sensitivity_delay.tex: OK
+AARB_ARTICLE_1_Submit_Files/tables/sensitivity_fir_horizon.tex: OK
+AARB_ARTICLE_1_Submit_Files/tables/sensitivity_hydraulic.tex: OK
+AARB_ARTICLE_1_Submit_Files/tables/table_combined_robustness_summary.tex: OK
+AARB_ARTICLE_1_Submit_Files/tables/table_rear_reserve_tradeoff.tex: OK

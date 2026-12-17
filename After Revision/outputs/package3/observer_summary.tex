@@ -1,0 +1,16 @@
+\begin{tabular}{p{2.3cm}p{2.5cm}rrrrrrrr}
+\toprule
+Controller & Condition & $R_F$ & $R_R$ & $I_{max}$ (mA) & $I_{cmd}$ (mA) & Max non-LTR & $\beta$ RMSE (deg) & $\phi_{uF}$ RMSE (deg) & $\phi_{uR}$ RMSE (deg) \\
+\midrule
+Sampled LQR & Full-state reference & 0.15182 & 0.020437 & 4.7052 & 4.7052 & 0.73309 & 0 & 0 & 0 \\
+Sampled LQR & Noiseless observer & 0.15182 & 0.020437 & 4.7052 & 4.7052 & 0.73309 & 3.6588e-16 & 1.872e-16 & 3.288e-16 \\
+Sampled LQR & Initial estimation error & 0.15225 & 0.048085 & 20 & 50.327 & 0.95191 & 0.016075 & 0.0133 & 0.013289 \\
+Sampled LQR & Sensor noise and bias & 0.1571 & 0.024063 & 6.233 & 6.233 & 0.73352 & 0.003928 & 0.0056861 & 0.00169 \\
+Sampled LQR & 75 km/h payload mismatch & 0.20357 & 0.091859 & 7.2603 & 7.2603 & 0.89954 & 0.22643 & 0.082089 & 0.073897 \\
+Fixed 5\% rear-reserve FIR & Full-state reference & 0.054461 & 0.019203 & 19.381 & 19.381 & 0.75694 & 0 & 0 & 0 \\
+Fixed 5\% rear-reserve FIR & Noiseless observer & 0.054461 & 0.019203 & 19.381 & 19.381 & 0.75694 & 3.4241e-16 & 2.0797e-16 & 1.6675e-16 \\
+Fixed 5\% rear-reserve FIR & Initial estimation error & 0.054453 & 0.05436 & 20 & 53.236 & 0.95191 & 0.016075 & 0.0133 & 0.013289 \\
+Fixed 5\% rear-reserve FIR & Sensor noise and bias & 0.058799 & 0.022283 & 18.717 & 18.717 & 0.75188 & 0.0037642 & 0.0058418 & 0.0014401 \\
+Fixed 5\% rear-reserve FIR & 75 km/h payload mismatch & 0.096326 & 0.083244 & 19.847 & 19.847 & 0.8992 & 0.22571 & 0.081496 & 0.073536 \\
+\bottomrule
+\end{tabular}

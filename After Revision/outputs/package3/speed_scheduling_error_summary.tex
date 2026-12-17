@@ -1,0 +1,32 @@
+\begin{longtable}{rrrrrrrrrrr}
+\caption{Time-varying speed and scheduling-measurement-error replay summary. This trajectory screen is separate from main Tables 15--16, which evaluate all 170 and 42 plants against the frozen 70-km/h baseline, with all plants passing the one-sided rear test at 81 and 41 phases, respectively. The error sequence is archived in JSON for every 20-ms update.}\label{tab:step3a-scheduling-error} \\
+\toprule
+Profile & Payload & Controller & Bias & Mean error & RMS error & Max $|e_v|$ & $R_F$ & $R_R$ & $I_{max}$ mA & Feasible \\
+\midrule
+\endfirsthead
+\toprule
+Profile & Payload & Controller & Bias & Mean error & RMS error & Max $|e_v|$ & $R_F$ & $R_R$ & $I_{max}$ mA & Feasible \\
+\midrule
+\endhead
+\midrule
+\multicolumn{11}{r}{Continued on next page} \\
+\endfoot
+\bottomrule
+\endlastfoot
+acceleration & nominal & Rear-protected scheduled & -3 & -2.7689 & 3.019 & 4.9823 & 0.051461 & 0.011338 & 15.501 & yes \\
+acceleration & nominal & Balanced scheduled & -3 & -2.8151 & 3.0741 & 4.9964 & 0.040697 & 0.041792 & 31.775 & no \\
+acceleration & nominal & Rear-protected scheduled & 3 & 2.8278 & 3.0931 & 4.9932 & 0.050669 & 0.015603 & 22.59 & no \\
+acceleration & nominal & Balanced scheduled & 3 & 2.8696 & 3.1205 & 4.9971 & 0.039336 & 0.046408 & 19.949 & yes \\
+braking & nominal & Rear-protected scheduled & -3 & -2.7677 & 3.029 & 4.9972 & 0.049483 & 0.011604 & 17.091 & yes \\
+braking & nominal & Balanced scheduled & -3 & -2.8622 & 3.1052 & 4.9987 & 0.038874 & 0.040925 & 16.795 & yes \\
+braking & nominal & Rear-protected scheduled & 3 & 2.7773 & 2.9976 & 4.996 & 0.048982 & 0.015847 & 19.048 & yes \\
+braking & nominal & Balanced scheduled & 3 & 2.758 & 3.016 & 4.9839 & 0.03767 & 0.045232 & 25.562 & no \\
+acceleration & high & Rear-protected scheduled & -3 & -2.7898 & 3.056 & 4.982 & 0.048548 & 0.010315 & 17.133 & yes \\
+acceleration & high & Balanced scheduled & -3 & -2.6929 & 2.9822 & 4.9771 & 0.037837 & 0.03996 & 21.222 & no \\
+acceleration & high & Rear-protected scheduled & 3 & 2.8579 & 3.0925 & 4.9895 & 0.047848 & 0.01437 & 19.733 & yes \\
+acceleration & high & Balanced scheduled & 3 & 2.7707 & 3.0478 & 4.9467 & 0.037447 & 0.04542 & 21.214 & no \\
+braking & high & Rear-protected scheduled & -3 & -2.87 & 3.0916 & 4.9831 & 0.046643 & 0.011061 & 17.045 & yes \\
+braking & high & Balanced scheduled & -3 & -2.7775 & 3.0571 & 4.9309 & 0.036317 & 0.038948 & 16.629 & yes \\
+braking & high & Rear-protected scheduled & 3 & 2.8057 & 3.043 & 4.9262 & 0.045915 & 0.013819 & 19.552 & yes \\
+braking & high & Balanced scheduled & 3 & 2.7525 & 3.0105 & 4.9751 & 0.035583 & 0.04234 & 16.626 & yes \\
+\end{longtable}

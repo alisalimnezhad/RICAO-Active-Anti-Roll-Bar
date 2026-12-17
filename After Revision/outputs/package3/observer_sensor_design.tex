@@ -1,0 +1,19 @@
+\begin{equation}
+\begin{gathered}
+\resizebox{0.96\linewidth}{!}{$C_{\mathrm{meas}}=\begin{bmatrix}
+0 & 1 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 \\
+0 & 0 & 0 & 1 & 0 & 0 & 0 & 0 & 0 & 0 \\
+0 & 0 & 1 & 0 & 0 & 0 & 0 & 0 & 0 & 0 \\
+-198.8956 & -0.4799849 & 5.664281 & 8.748\times 10^{-16} & -82.68229 & -134.3854 & 9.891\times 10^{-7} & 0 & 9.891\times 10^{-7} & 0 \\
+0 & 0 & 0 & 0 & 0 & 0 & 1 & 0 & 0 & 0 \\
+0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 1 & 0
+\end{bmatrix}$}
+\end{gathered}
+\end{equation}
+\noindent Sensor order is yaw rate $r$, roll rate $p$, body roll $\phi$, lateral acceleration $a_y$, front pressure $P_F$, rear pressure $P_R$. The observability matrix has rank 10. Road-wheel steering is a separately measured seventh sensor channel and is not a state-observability row.
+\begin{align}
+Q_s&=\operatorname{diag}\bigl((2\times10^{-4})^2I_4,(1\times10^{-4})^2I_2,(1\times10^{-5})^2I_4\bigr),\\
+R&=\operatorname{diag}\bigl((3.491\times10^{-4})^2,(5.236\times10^{-4})^2,(8.727\times10^{-4})^2,\\
+&\qquad(2\times10^{-2})^2,(2.5\times10^{4})^2,(2.5\times10^{4})^2\bigr).
+\end{align}
+\noindent Process-noise standard deviations use scaled state coordinates; measurement standard deviations and fixed biases are listed in Table~\ref{tab:step3b-sensor}.
